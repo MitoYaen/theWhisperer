@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15ab9e43d460854ea340b89b24d80e1, type: 3}
+  m_Name: Post_D4_1
+  m_EditorClassIdentifier: 
+  SourcePlatform: 3
+  PosterName: Hamvatan
+  postImage: {fileID: 3181200649383912275, guid: b7f097623a1cf5048859900f2967927c, type: 3}
+  SourceGenre: 1
+  postTime:
+    year: 2022
+    month: 9
+    day: 19
+    hour: 1
+    minute: 0
+    second: 0
+  EventHappenedTime:
+    year: 2022
+    month: 9
+    day: 19
+    hour: 18
+    minute: 0
+    second: 0
+  BriefDescriptionText: List of addresses for Morality Police and Judges responsible
+    for disappearances.
+  QuoteFromTheSource: The regime is trying to silence its people at every turn, but
+    we are stronger than ever.
+  Tag1: NeverBackDown
+  Tag2: WomenLifeFreedom
+  Tag3: MoralityPolice
+  IsTag1Changed: 0
+  IsTag2Changed: 0
+  IsTag3Changed: 0
+  availableFromDay: 4
+  isRealSource: 1
+  PostLeaning: 2
+  suitablePlatforms: 0
+  initialEngagement: 980
+  riskLevel: 90
+  contentDirection: 0
+  tagCaptionDictionary: {fileID: 11400000, guid: 93b30f951d82bc94c9682ba96dbc99f7, type: 2}

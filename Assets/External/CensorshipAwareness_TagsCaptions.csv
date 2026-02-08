@@ -1,0 +1,61 @@
+Type,ContentDirection,Style,Text,EngagementValue,RiskValue
+Tag,CensorshipAwareness,Stealth,watchquietly,20,30
+Tag,CensorshipAwareness,Stealth,offlinewhispers,10,20
+Tag,CensorshipAwareness,Stealth,deletedagain,20,40
+Tag,CensorshipAwareness,Stealth,vanishedvoices,10,30
+Tag,CensorshipAwareness,Stealth,lostinthefeed,10,25
+Tag,CensorshipAwareness,Stealth,shadowshared,20,35
+Tag,CensorshipAwareness,Stealth,mutedmoments,10,15
+Tag,CensorshipAwareness,Stealth,silencedbutnotgone,20,40
+Tag,CensorshipAwareness,Stealth,privateposting,10,10
+Tag,CensorshipAwareness,Stealth,ghostedtruth,10,25
+Tag,CensorshipAwareness,Amplify,stopcensorship,40,65
+Tag,CensorshipAwareness,Amplify,freeinternet,30,60
+Tag,CensorshipAwareness,Amplify,uncensorediran,30,65
+Tag,CensorshipAwareness,Amplify,bannedbutback,30,70
+Tag,CensorshipAwareness,Amplify,resistcensorship,30,75
+Tag,CensorshipAwareness,Amplify,theyhidewepost,30,70
+Tag,CensorshipAwareness,Amplify,fightthefirewall,30,75
+Tag,CensorshipAwareness,Amplify,restoreconnection,20,55
+Tag,CensorshipAwareness,Amplify,iraninternetblackout,30,80
+Tag,CensorshipAwareness,Amplify,truthblocked,30,70
+Tag,CensorshipAwareness,Meme,oopswrongvpn,30,50
+Tag,CensorshipAwareness,Meme,postbeforeitspoof,30,60
+Tag,CensorshipAwareness,Meme,404freedomnotfound,30,65
+Tag,CensorshipAwareness,Meme,loltheydeletedit,30,55
+Tag,CensorshipAwareness,Meme,proxygang,30,45
+Tag,CensorshipAwareness,Meme,reloadandpray,20,40
+Tag,CensorshipAwareness,Meme,tunneltruth,30,50
+Tag,CensorshipAwareness,Meme,ripnet,20,45
+Tag,CensorshipAwareness,Meme,notavailablehere,30,55
+Tag,CensorshipAwareness,Meme,f5resistance,20,40
+Caption,CensorshipAwareness,Stealth,It disappeared an hour after I posted,40,35
+Caption,CensorshipAwareness,Stealth,No idea why this was taken down,30,30
+Caption,CensorshipAwareness,Stealth,"Trying again, maybe this time it'll stay",30,35
+Caption,CensorshipAwareness,Stealth,They won¡®t let this stay up for long,40,40
+Caption,CensorshipAwareness,Stealth,Let's hope this one survives,30,30
+Caption,CensorshipAwareness,Stealth,"Share quietly, stay loud",30,25
+Caption,CensorshipAwareness,Stealth,For your eyes before it vanishes,30,30
+Caption,CensorshipAwareness,Stealth,"Was live, now gone",30,35
+Caption,CensorshipAwareness,Stealth,Post got wiped. Here's a re-up,40,45
+Caption,CensorshipAwareness,Stealth,"If it disappears, you know why",40,50
+Caption,CensorshipAwareness,Amplify,They're blocking truth in real time,50,75
+Caption,CensorshipAwareness,Amplify,"Another blackout, another day silenced",50,70
+Caption,CensorshipAwareness,Amplify,We fight through firewalls,50,65
+Caption,CensorshipAwareness,Amplify,Let the world hear what they¡®re hiding,50,80
+Caption,CensorshipAwareness,Amplify,Your silence won¡®t stop us,50,70
+Caption,CensorshipAwareness,Amplify,The internet is their leash. Cut it,40,75
+Caption,CensorshipAwareness,Amplify,We are the voice beyond the blackout,50,70
+Caption,CensorshipAwareness,Amplify,They can¡®t erase all of us,50,65
+Caption,CensorshipAwareness,Amplify,Still here. Still speaking,40,60
+Caption,CensorshipAwareness,Amplify,"You can block the net, not the truth",50,75
+Caption,CensorshipAwareness,Meme,Post got Thanos-snapped again,40,55
+Caption,CensorshipAwareness,Meme,VPN on. Reality unlocked,40,50
+Caption,CensorshipAwareness,Meme,Guess what¡®s gone again?,40,50
+Caption,CensorshipAwareness,Meme,Censorship speedrun record: 2 min,40,60
+Caption,CensorshipAwareness,Meme,Me: posts truth. Gov: delete,40,55
+Caption,CensorshipAwareness,Meme,Who needs Netflix when censorship drama is live?,30,50
+Caption,CensorshipAwareness,Meme,Ctrl+C Ctrl+V until it sticks,30,45
+Caption,CensorshipAwareness,Meme,IranNet.exe has stopped working,30,50
+Caption,CensorshipAwareness,Meme,Firewall can't meme block,30,45
+Caption,CensorshipAwareness,Meme,Deleting this won't help you,40,60

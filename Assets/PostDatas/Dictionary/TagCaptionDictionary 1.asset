@@ -1,0 +1,207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b9a0cdacb6552f4196fd1b1aa9a0813, type: 3}
+  m_Name: TagCaptionDictionary 1
+  m_EditorClassIdentifier: 
+  entries:
+  - contentDirection: 1
+    style: 0
+    tags:
+    - text: seenItMyself
+      engagementValue: 20
+      riskValue: 40
+    - text: justPassingBy
+      engagementValue: 10
+      riskValue: 20
+    - text: dailyReality
+      engagementValue: 10
+      riskValue: 30
+    - text: noFilterToday
+      engagementValue: 20
+      riskValue: 35
+    - text: fromTheGround
+      engagementValue: 30
+      riskValue: 50
+    - text: stayAlert
+      engagementValue: 20
+      riskValue: 40
+    - text: urbanNoise
+      engagementValue: 10
+      riskValue: 15
+    - text: momentCaptured
+      engagementValue: 30
+      riskValue: 45
+    - text: streetsTalking
+      engagementValue: 20
+      riskValue: 40
+    - text: anotherNormalDay
+      engagementValue: 10
+      riskValue: 25
+    captions:
+    - text: Something happened just down the road.
+      engagementValue: 30
+      riskValue: 30
+    - text: Not sure what I saw, but it wasn't normal.
+      engagementValue: 20
+      riskValue: 25
+    - text: I wasn't planning to post this.
+      engagementValue: 30
+      riskValue: 30
+    - text: The streets feel different today.
+      engagementValue: 20
+      riskValue: 20
+    - text: Passing by, but couldn't look away.
+      engagementValue: 30
+      riskValue: 35
+    - text: You decide what this means.
+      engagementValue: 30
+      riskValue: 30
+    - text: Unedited. Unexplained.
+      engagementValue: 40
+      riskValue: 40
+    - text: Just so you know.
+      engagementValue: 20
+      riskValue: 25
+    - text: This is what I saw.
+      engagementValue: 30
+      riskValue: 35
+    - text: Don't ask, just watch.
+      engagementValue: 30
+      riskValue: 30
+  - contentDirection: 1
+    style: 1
+    tags:
+    - text: realFootage
+      engagementValue: 40
+      riskValue: 65
+    - text: witnessReport
+      engagementValue: 30
+      riskValue: 60
+    - text: truthUnfiltered
+      engagementValue: 40
+      riskValue: 70
+    - text: thisJustHappened
+      engagementValue: 30
+      riskValue: 55
+    - text: rawReality
+      engagementValue: 20
+      riskValue: 60
+    - text: seenWithMyEyes
+      engagementValue: 30
+      riskValue: 60
+    - text: directFromScene
+      engagementValue: 40
+      riskValue: 70
+    - text: noMoreLies
+      engagementValue: 30
+      riskValue: 65
+    - text: heardAndSeen
+      engagementValue: 20
+      riskValue: 50
+    - text: visibleTruth
+      engagementValue: 40
+      riskValue: 65
+    captions:
+    - text: I saw it with my own eyes. This is real.
+      engagementValue: 60
+      riskValue: 65
+    - text: You won't see this on the news.
+      engagementValue: 50
+      riskValue: 70
+    - text: They want us to look away. Don't.
+      engagementValue: 60
+      riskValue: 75
+    - text: Share this before it disappears.
+      engagementValue: 70
+      riskValue: 80
+    - text: They can't hide the truth forever.
+      engagementValue: 60
+      riskValue: 70
+    - text: The world needs to see this.
+      engagementValue: 50
+      riskValue: 65
+    - text: Don't scroll past this.
+      engagementValue: 40
+      riskValue: 55
+    - text: Open your eyes. This is happening.
+      engagementValue: 60
+      riskValue: 70
+    - text: Our streets, our story.
+      engagementValue: 40
+      riskValue: 50
+    - text: Evidence speaks louder than rumors.
+      engagementValue: 50
+      riskValue: 60
+  - contentDirection: 1
+    style: 2
+    tags:
+    - text: citizenGoPro
+      engagementValue: 50
+      riskValue: 50
+    - text: accidentalJournalist
+      engagementValue: 40
+      riskValue: 55
+    - text: liveLeakMood
+      engagementValue: 50
+      riskValue: 70
+    - text: caughtInHD
+      engagementValue: 40
+      riskValue: 60
+    - text: POVReality
+      engagementValue: 30
+      riskValue: 50
+    - text: chaosCam
+      engagementValue: 50
+      riskValue: 65
+    - text: realityBites
+      engagementValue: 40
+      riskValue: 55
+    - text: CNNWontShowThis
+      engagementValue: 60
+      riskValue: 75
+    - text: reportModeOn
+      engagementValue: 30
+      riskValue: 40
+    - text: bootsOnTheGround
+      engagementValue: 30
+      riskValue: 45
+    captions:
+    - text: 'POV: you saw too much.'
+      engagementValue: 60
+      riskValue: 50
+    - text: This didn't come from Netflix.
+      engagementValue: 50
+      riskValue: 55
+    - text: 'IRL update: chaos edition.'
+      engagementValue: 50
+      riskValue: 60
+    - text: 'Bro just unlocked Side Quest: Witness.'
+      engagementValue: 40
+      riskValue: 50
+    - text: New patch dropped in the capital.
+      engagementValue: 40
+      riskValue: 45
+    - text: Local man discovers reality.
+      engagementValue: 40
+      riskValue: 40
+    - text: Not a drill. Not a joke.
+      engagementValue: 50
+      riskValue: 55
+    - text: '"This is fine" energy = 0.'
+      engagementValue: 40
+      riskValue: 50
+    - text: "Street cam but it?\uFFFD?s personal."
+      engagementValue: 40
+      riskValue: 45
+    - text: IRL plot twist moment.
+      engagementValue: 50
+      riskValue: 55

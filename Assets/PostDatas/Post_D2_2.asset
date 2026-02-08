@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15ab9e43d460854ea340b89b24d80e1, type: 3}
+  m_Name: Post_D2_2
+  m_EditorClassIdentifier: 
+  SourcePlatform: 4
+  PosterName: Niloufar_Dances
+  postImage: {fileID: 1135887859790205055, guid: fdf3fbf5465de4d4ebeac6a02d132fb1, type: 3}
+  SourceGenre: 1
+  postTime:
+    year: 2022
+    month: 9
+    day: 17
+    hour: 8
+    minute: 15
+    second: 0
+  EventHappenedTime:
+    year: 2022
+    month: 9
+    day: 18
+    hour: 13
+    minute: 30
+    second: 0
+  BriefDescriptionText: A personal protest challenge clip showing defiance.
+  QuoteFromTheSource: "I\u2019m doing my part for change by taking part in the challenge."
+  Tag1: WomanLifeFreedom
+  Tag2: SpreadTheTruth
+  Tag3: ViralActivism
+  IsTag1Changed: 0
+  IsTag2Changed: 0
+  IsTag3Changed: 0
+  availableFromDay: 2
+  isRealSource: 1
+  PostLeaning: 2
+  suitablePlatforms: 4
+  initialEngagement: 310
+  riskLevel: 42
+  contentDirection: 1
+  tagCaptionDictionary: {fileID: 11400000, guid: 93b30f951d82bc94c9682ba96dbc99f7, type: 2}

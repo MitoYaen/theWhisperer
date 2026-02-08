@@ -1,0 +1,70 @@
+Type,ContentDirection,Style,Text,EngagementValue,RiskValue,,,,,,,,,,
+caption,Martyrdom,Amplify,"""Activism goes viral. Let¡®s make our voices heard.""",90,85,,,,,,,,,,0.85
+caption,Martyrdom,Amplify,"""Another protestor taken. Another life lost. How many more must be sacrificed?""",85,90,,,,,,,,,,0.9
+caption,CensorshipAwareness,Stealth,"""Censorship is real, but we are smarter.""",70,60,,,,,,,,,,0.6
+caption,PoliticalCommentary,Stealth,"""Destruction is never the answer. We need peace, not chaos.""",75,80,,,,,,,,,,0.8
+caption,Martyrdom,Amplify,"""Each life lost is a call to action. #RememberThem""",85,90,,,,,,,,,,0.9
+caption,ProtestOrganization,Amplify,"""Every person taken by the morality police is a tragedy.""",85,90,,,,,,,,,,0.9
+caption,CensorshipAwareness,Stealth,"""Fear can¡®t stop us. #WeAreEverywhere""",70,60,,,,,,,,,,0.6
+caption,Martyrdom,Amplify,"""Follow in Mahsa¡®s footsteps, let her death not be in vain.""",90,85,,,,,,,,,,0.85
+caption,Martyrdom,Amplify,"""I¡®m doing my part for change by taking part in the challenge.""",90,85,,,,,,,,,,0.85
+caption,PoliticalCommentary,Stealth,"""Innocent lives are being lost.""",75,80,,,,,,,,,,0.8
+caption,ProtestOrganization,Amplify,"""It¡®s time to stop this brutality. We demand justice.""",85,90,,,,,,,,,,0.9
+caption,CensorshipAwareness,Stealth,"""Never let the government see your face. VPN for protection.""",70,60,,,,,,,,,,0.6
+caption,Martyrdom,Amplify,"""Revolution through the screen. Join us.""",90,85,,,,,,,,,,0.85
+caption,ProtestOrganization,Amplify,"""Strength lies in numbers. Let¡®s rise as one, this fight is for our daughters.""",65,50,,,,,,,,,,0.5
+caption,CensorshipAwareness,Stealth,"""The eyes of the regime are everywhere, but so are we. #FightInTheShadows""",70,60,,,,,,,,,,0.6
+caption,Martyrdom,Amplify,"""The fight for justice continues. We fight for the ones taken.""",90,85,,,,,,,,,,0.85
+caption,ProtestOrganization,Amplify,"""The morality police are taking innocent people every day. How many more lives must be lost for us to rise?""",85,90,,,,,,,,,,0.9
+caption,InternationalSolidarity,Stealth,"""The protests are growing, and the world is watching.""",80,70,,,,,,,,,,0.7
+caption,InternationalSolidarity,Stealth,"""The regime thinks they can stop us with fear. We will not be silenced.""",80,70,,,,,,,,,,0.7
+caption,ProtestOrganization,Amplify,"""The regime¡®s fear is our power. #StandFirm""",90,85,,,,,,,,,,0.85
+caption,EyewitnessReport,Amplify,"""The streets are alive with voices demanding freedom, but the regime is pushing back. We stand for our rights.""",90,85,,,,,,,,,,0.85
+caption,PoliticalCommentary,Stealth,"""The truth is subtle. Can you read between the lines?""",75,80,,,,,,,,,,0.8
+caption,CensorshipAwareness,Stealth,"""They are watching, but we are everywhere. The more they crack down, the more we resist.""",70,60,,,,,,,,,,0.6
+caption,InternationalSolidarity,Stealth,"""They can imprison our bodies, but not our spirits.""",80,70,,,,,,,,,,0.7
+caption,Martyrdom,Amplify,"""They may have taken Niloufar, but they can¡®t take our spirit.""",90,85,,,,,,,,,,0.85
+caption,ProtestOrganization,Amplify,"""They may try to break us, but we will rise.""",90,85,,,,,,,,,,0.85
+caption,Martyrdom,Amplify,"""This is for you, Niloufar. We won¡®t forget.""",90,85,,,,,,,,,,0.85
+caption,ProtestOrganization,Amplify,"""This is our fight, together. Don¡®t let fear divide us.""",65,50,,,,,,,,,,0.5
+caption,ProtestOrganization,Amplify,"""We are the revolution. #NoTurningBack""",90,85,,,,,,,,,,0.85
+caption,CensorshipAwareness,Stealth,"""We are the unseen force. Stay anonymous. #DigitalWarriors""",70,60,,,,,,,,,,0.6
+caption,Martyrdom,Amplify,"""We keep fighting for those we¡®ve lost. #Martyrs""",85,90,,,,,,,,,,0.9
+caption,ProtestOrganization,Amplify,"""We may be divided, but our cause unites us. Don¡®t let fear break us apart.""",65,50,,,,,,,,,,0.5
+caption,Martyrdom,Amplify,"""We will not forget their names. #FightForJustice""",85,90,,,,,,,,,,0.9
+caption,ProtestOrganization,Amplify,"""We won¡®t let them take any more lives.""",85,90,,,,,,,,,,0.9
+caption,CensorshipAwareness,Stealth,"""Your safety is your first priority. Use a VPN!""",70,60,,,,,,,,,,0.6
+tag,PoliticalCommentary,Stealth,#CensorshipResist,75,80,,,,,,,,,,0.8
+tag,CensorshipAwareness,Stealth,#CensorshipTrap,65,60,,,,,,,,,,0.6
+tag,CensorshipAwareness,Stealth,#DigitalResistance,80,70,,,,,,,,,,0.7
+tag,CensorshipAwareness,Stealth,#EncryptedFreedom,70,60,,,,,,,,,,0.6
+tag,ProtestOrganization,Amplify,#EndMoralityPolice,85,90,,,,,,,,,,0.9
+tag,Martyrdom,Amplify,#EndTheViolence,85,90,,,,,,,,,,0.9
+tag,Martyrdom,Amplify,#FightForJustice,85,90,,,,,,,,,,0.9
+tag,CensorshipAwareness,Stealth,#FightInTheShadows,70,60,,,,,,,,,,0.6
+tag,Martyrdom,Amplify,#ForNiloufar,90,85,,,,,,,,,,0.85
+tag,CensorshipAwareness,Stealth,#Freedom,70,60,,,,,,,,,,0.6
+tag,ProtestOrganization,Amplify,#FreeTheInnocent,85,90,,,,,,,,,,0.9
+tag,Martyrdom,Amplify,#InMemoryOfNiloofar,75,80,,,,,,,,,,0.8
+tag,PoliticalCommentary,Amplify,#IranEconomy,55,40,,,,,,,,,,0.4
+tag,InternationalSolidarity,Stealth,#IranRevolution,80,70,,,,,,,,,,0.7
+tag,Martyrdom,Amplify,#Martyrs,85,90,,,,,,,,,,0.9
+tag,ProtestOrganization,Amplify,#NeverBackDown,90,85,,,,,,,,,,0.85
+tag,Martyrdom,Amplify,#NeverForget,90,85,,,,,,,,,,0.85
+tag,ProtestOrganization,Amplify,#NoTurningBack,90,85,,,,,,,,,,0.85
+tag,EyewitnessReport,Amplify,#Protest,90,85,,,,,,,,,,0.85
+tag,Martyrdom,Amplify,#RememberThem,85,90,,,,,,,,,,0.9
+tag,Martyrdom,Amplify,#SpreadTheTruth,90,85,,,,,,,,,,0.85
+tag,InternationalSolidarity,Stealth,#StandUpForFreedom,80,70,,,,,,,,,,0.7
+tag,CensorshipAwareness,Stealth,#StaySafe,70,60,,,,,,,,,,0.6
+tag,CensorshipAwareness,Stealth,#StayStrong,70,60,,,,,,,,,,0.6
+tag,PoliticalCommentary,Stealth,#StopTheDestruction,75,80,,,,,,,,,,0.8
+tag,ProtestOrganization,Amplify,#StopTheMoralityPolice,85,90,,,,,,,,,,0.9
+tag,PoliticalCommentary,Stealth,#StopTheProtests,75,80,,,,,,,,,,0.8
+tag,ProtestOrganization,Amplify,#UnitedWeStand,65,50,,,,,,,,,,0.5
+tag,ProtestOrganization,Amplify,#UnityForFreedom,65,50,,,,,,,,,,0.5
+tag,ProtestOrganization,Amplify,#UnityIsStrength,65,50,,,,,,,,,,0.5
+tag,Martyrdom,Amplify,#ViralActivism,90,85,,,,,,,,,,0.85
+tag,Martyrdom,Amplify,#ViralChange,90,85,,,,,,,,,,0.85
+tag,CensorshipAwareness,Stealth,#WeAreEverywhere,70,60,,,,,,,,,,0.6
+tag,ProtestOrganization,Amplify,#WomenLifeFreedom,90,85,,,,,,,,,,0.85

@@ -1,0 +1,61 @@
+Type,ContentDirection,Style,Text,EngagementValue,RiskValue
+Tag,Disinformation,Stealth,alternativeview,20,25
+Tag,Disinformation,Stealth,hiddenfacts,20,30
+Tag,Disinformation,Stealth,digdeeper,20,35
+Tag,Disinformation,Stealth,whattheydontshow,20,40
+Tag,Disinformation,Stealth,quietresistance,10,25
+Tag,Disinformation,Stealth,subtletruth,20,30
+Tag,Disinformation,Stealth,filterthis,10,20
+Tag,Disinformation,Stealth,otherangle,10,25
+Tag,Disinformation,Stealth,rethinkthis,20,35
+Tag,Disinformation,Stealth,softsignal,10,20
+Caption,Disinformation,Stealth,Sometimes the loudest voices aren¡®t telling the whole story,30,40
+Caption,Disinformation,Stealth,Truth can be quiet. Listen closely,30,35
+Caption,Disinformation,Stealth,You saw one version. There¡®s always another,30,45
+Caption,Disinformation,Stealth,What if the real story isn¡®t trending?,30,40
+Caption,Disinformation,Stealth,Double-check. Triple-think,20,30
+Caption,Disinformation,Stealth,The truth isn¡®t always loud,30,35
+Caption,Disinformation,Stealth,"They want you to look there, not here",20,40
+Caption,Disinformation,Stealth,There¡®s more behind the silence,30,35
+Caption,Disinformation,Stealth,Don¡®t trust every headline,30,45
+Caption,Disinformation,Stealth,This didn¡®t make the news for a reason,20,30
+Tag,Disinformation,Amplify,fakecoverage,30,60
+Tag,Disinformation,Amplify,exposebias,30,55
+Tag,Disinformation,Amplify,misinfoalert,30,50
+Tag,Disinformation,Amplify,truthmatters,20,45
+Tag,Disinformation,Amplify,propagandawatch,30,60
+Tag,Disinformation,Amplify,correctthenarrative,20,50
+Tag,Disinformation,Amplify,spinexposed,20,55
+Tag,Disinformation,Amplify,factsoverfear,20,40
+Tag,Disinformation,Amplify,manipulatedmedia,30,60
+Tag,Disinformation,Amplify,donotbesilenced,20,45
+Caption,Disinformation,Amplify,This is not journalism. This is spin,40,60
+Caption,Disinformation,Amplify,Catch the lie before it spreads,40,55
+Caption,Disinformation,Amplify,Stop falling for staged stories,30,60
+Caption,Disinformation,Amplify,Real truth. Not edited facts,40,50
+Caption,Disinformation,Amplify,They publish what they¡®re told to,30,60
+Caption,Disinformation,Amplify,We see through your media tricks,30,50
+Caption,Disinformation,Amplify,That footage was old. The lie is fresh,30,55
+Caption,Disinformation,Amplify,"When the media becomes the story, trust is broken",30,60
+Caption,Disinformation,Amplify,Misinformation kills movements,30,55
+Caption,Disinformation,Amplify,Correct the lie before it becomes truth,30,50
+Tag,Disinformation,Meme,yesterdaysnews,20,30
+Tag,Disinformation,Meme,stagedagain,20,35
+Tag,Disinformation,Meme,mediafail,30,40
+Tag,Disinformation,Meme,oopswrongclip,30,45
+Tag,Disinformation,Meme,recyclednews,20,30
+Tag,Disinformation,Meme,sameoldtricks,30,35
+Tag,Disinformation,Meme,misinfoLOL,20,40
+Tag,Disinformation,Meme,trustissues,20,35
+Tag,Disinformation,Meme,clownreporting,30,45
+Tag,Disinformation,Meme,newsparody,30,40
+Caption,Disinformation,Meme,"That¡®s not today¡®s protest, that¡®s last year¡®s weather report",40,45
+Caption,Disinformation,Meme,Breaking: Media forgets to update the file name,40,50
+Caption,Disinformation,Meme,This just in: fake again,30,45
+Caption,Disinformation,Meme,Next up: recycled outrage,30,40
+Caption,Disinformation,Meme,Insert dramatic music to distract from the lies,30,45
+Caption,Disinformation,Meme,"Congrats, that¡®s a stock photo",30,50
+Caption,Disinformation,Meme,"Another day, another miscaptioned riot",30,45
+Caption,Disinformation,Meme,"Might as well use AI next time, it¡®ll lie cleaner",40,50
+Caption,Disinformation,Meme,Media vs Reality: who wore it better?,40,50
+Caption,Disinformation,Meme,When the meme is more accurate than the article,40,45

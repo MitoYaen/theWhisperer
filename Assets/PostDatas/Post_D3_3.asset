@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15ab9e43d460854ea340b89b24d80e1, type: 3}
+  m_Name: Post_D3_3
+  m_EditorClassIdentifier: 
+  SourcePlatform: 5
+  PosterName: User5082101
+  postImage: {fileID: 2343493215408874895, guid: 0f6dfbf185c585e4a937413398fb4995, type: 3}
+  SourceGenre: 1
+  postTime:
+    year: 2022
+    month: 9
+    day: 18
+    hour: 3
+    minute: 30
+    second: 0
+  EventHappenedTime:
+    year: 2022
+    month: 9
+    day: 19
+    hour: 18
+    minute: 0
+    second: 0
+  BriefDescriptionText: Personal tribute video reposted to mourn a protester.
+  QuoteFromTheSource: "I used to protest with my friend, now she\u2019s gone. Her
+    name was Niloufar. We will keep fighting for her."
+  Tag1: InMemoryOfNiloufar
+  Tag2: ForNiloufar
+  Tag3: FightForHer
+  IsTag1Changed: 0
+  IsTag2Changed: 0
+  IsTag3Changed: 0
+  availableFromDay: 3
+  isRealSource: 1
+  PostLeaning: 2
+  suitablePlatforms: 4
+  initialEngagement: 420
+  riskLevel: 60
+  contentDirection: 5
+  tagCaptionDictionary: {fileID: 11400000, guid: 93b30f951d82bc94c9682ba96dbc99f7, type: 2}

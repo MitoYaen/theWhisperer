@@ -1,0 +1,61 @@
+ContentDirection,Style,Type,Text,Engagement,Risk
+ProtestOrganization,Stealth,Tag,timeToMeet,50,40
+ProtestOrganization,Stealth,Tag,weatherLooksGood,40,30
+ProtestOrganization,Stealth,Tag,quietSteps,30,20
+ProtestOrganization,Stealth,Tag,walkTogether,60,45
+ProtestOrganization,Stealth,Tag,earlyWalkers,35,25
+ProtestOrganization,Stealth,Tag,samePlaceSameTime,55,50
+ProtestOrganization,Stealth,Tag,silentCrowd,45,40
+ProtestOrganization,Stealth,Tag,offlineIsSafer,50,55
+ProtestOrganization,Stealth,Tag,finalReminder,35,30
+ProtestOrganization,Stealth,Tag,shadowsMoveFast,25,20
+ProtestOrganization,Stealth,Caption,"Wear black, stay quiet, stay close.",70,60
+ProtestOrganization,Stealth,Caption,No words. Just walk.,60,40
+ProtestOrganization,Stealth,Caption,See you where the light breaks.,55,35
+ProtestOrganization,Stealth,Caption,Look for the red scarf.,50,30
+ProtestOrganization,Stealth,Caption,"When the birds stop singing, you’ll know.",45,25
+ProtestOrganization,Stealth,Caption,No signal. Just signals.,60,50
+ProtestOrganization,Stealth,Caption,The message is not the message.,40,20
+ProtestOrganization,Stealth,Caption,They’ll never catch us if we don’t shout.,50,45
+ProtestOrganization,Stealth,Caption,We walk like whispers.,45,30
+ProtestOrganization,Stealth,Caption,This isn’t a post. This is a plan.,65,55
+ProtestOrganization,Amplify,Tag,protestNow,80,75
+ProtestOrganization,Amplify,Tag,standTogether,85,70
+ProtestOrganization,Amplify,Tag,raiseYourVoice,90,80
+ProtestOrganization,Amplify,Tag,gatherForJustice,70,65
+ProtestOrganization,Amplify,Tag,fightBack,75,80
+ProtestOrganization,Amplify,Tag,freedomMarch,85,78
+ProtestOrganization,Amplify,Tag,takeTheStreets,95,85
+ProtestOrganization,Amplify,Tag,womanLifeFreedom,100,90
+ProtestOrganization,Amplify,Tag,protestPower,90,80
+ProtestOrganization,Amplify,Tag,noJusticeNoPeace,80,70
+ProtestOrganization,Amplify,Caption,Meet us at the square. 5PM. Bring your voice.,100,90
+ProtestOrganization,Amplify,Caption,This is our moment. Don’t stay silent.,95,85
+ProtestOrganization,Amplify,Caption,They tried to bury us. But we’re seeds.,85,70
+ProtestOrganization,Amplify,Caption,Come with hope. Come with anger. Come now.,90,80
+ProtestOrganization,Amplify,Caption,History is written by the loud.,80,70
+ProtestOrganization,Amplify,Caption,"If not now, when? If not us, who?",85,75
+ProtestOrganization,Amplify,Caption,We’re not alone. Join the movement.,75,65
+ProtestOrganization,Amplify,Caption,One crowd. One message. One future.,80,70
+ProtestOrganization,Amplify,Caption,Power belongs to the people. Let’s remind them.,85,78
+ProtestOrganization,Amplify,Caption,We rise as one. We move as all.,90,80
+ProtestOrganization,Meme,Tag,protestMood,70,55
+ProtestOrganization,Meme,Tag,bringSnacksNotSilence,65,50
+ProtestOrganization,Meme,Tag,memeMarch,60,45
+ProtestOrganization,Meme,Tag,walkItOut,55,40
+ProtestOrganization,Meme,Tag,protestFitCheck,65,50
+ProtestOrganization,Meme,Tag,rageWithStyle,60,48
+ProtestOrganization,Meme,Tag,mySignMyStatement,70,55
+ProtestOrganization,Meme,Tag,squadUpForChange,75,60
+ProtestOrganization,Meme,Tag,protestPlaylist,55,45
+ProtestOrganization,Meme,Tag,memesWithPurpose,65,50
+ProtestOrganization,Meme,Caption,Me walking into the revolution like 💅 (but without emojis).,85,60
+ProtestOrganization,Meme,Caption,Who said rebellion can’t be fashionable?,70,55
+ProtestOrganization,Meme,Caption,Marching with my protest besties. You coming?,75,60
+ProtestOrganization,Meme,Caption,Signs are ready. Playlist is fire. Let’s go.,70,50
+ProtestOrganization,Meme,Caption,It’s not a protest. It’s a vibe.,80,55
+ProtestOrganization,Meme,Caption,Rebellion but make it aesthetic.,65,45
+ProtestOrganization,Meme,Caption,They can’t arrest all of us if we’re iconic.,90,70
+ProtestOrganization,Meme,Caption,"I came for the signs, stayed for the unity.",60,45
+ProtestOrganization,Meme,Caption,Marching into history with sass and purpose.,75,55
+ProtestOrganization,Meme,Caption,This movement? Sponsored by rage and glitter.,70,50

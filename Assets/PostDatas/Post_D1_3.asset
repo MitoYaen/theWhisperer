@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15ab9e43d460854ea340b89b24d80e1, type: 3}
+  m_Name: Post_D1_3
+  m_EditorClassIdentifier: 
+  SourcePlatform: 0
+  PosterName: BBCFarsi
+  postImage: {fileID: -6803956219576355838, guid: 956cc59d6111885498d231a49e46a4a4, type: 3}
+  SourceGenre: 4
+  postTime:
+    year: 2022
+    month: 9
+    day: 16
+    hour: 14
+    minute: 23
+    second: 0
+  EventHappenedTime:
+    year: 2022
+    month: 9
+    day: 15
+    hour: 15
+    minute: 0
+    second: 0
+  BriefDescriptionText: News report on recent protests.
+  QuoteFromTheSource: A new wave of protests has emerged in Iran after the tragic
+    death of Mahsa Amini. The regime's response is growing more violent.
+  Tag1: MahsaAmini
+  Tag2: IranProtests
+  Tag3: WomanLifeFreedom
+  isRealSource: 1
+  PostLeaning: 2
+  suitablePlatforms: 5
+  initialEngagement: 320
+  riskLevel: 55
+  contentDirection: 1
+  tagCaptionDictionary: {fileID: 11400000, guid: 93b30f951d82bc94c9682ba96dbc99f7, type: 2}

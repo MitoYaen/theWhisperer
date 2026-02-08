@@ -1,0 +1,61 @@
+Type,ContentDirection,Style,Text,EngagementValue,RiskValue
+Tag,EyewitnessReport,Stealth,seenItMyself,20,40
+Tag,EyewitnessReport,Stealth,justPassingBy,10,20
+Tag,EyewitnessReport,Stealth,dailyReality,10,30
+Tag,EyewitnessReport,Stealth,noFilterToday,20,35
+Tag,EyewitnessReport,Stealth,fromTheGround,30,50
+Tag,EyewitnessReport,Stealth,stayAlert,20,40
+Tag,EyewitnessReport,Stealth,urbanNoise,10,15
+Tag,EyewitnessReport,Stealth,momentCaptured,30,45
+Tag,EyewitnessReport,Stealth,streetsTalking,20,40
+Tag,EyewitnessReport,Stealth,anotherNormalDay,10,25
+Tag,EyewitnessReport,Amplify,realFootage,40,65
+Tag,EyewitnessReport,Amplify,witnessReport,30,60
+Tag,EyewitnessReport,Amplify,truthUnfiltered,40,70
+Tag,EyewitnessReport,Amplify,thisJustHappened,30,55
+Tag,EyewitnessReport,Amplify,rawReality,20,60
+Tag,EyewitnessReport,Amplify,seenWithMyEyes,30,60
+Tag,EyewitnessReport,Amplify,directFromScene,40,70
+Tag,EyewitnessReport,Amplify,noMoreLies,30,65
+Tag,EyewitnessReport,Amplify,heardAndSeen,20,50
+Tag,EyewitnessReport,Amplify,visibleTruth,40,65
+Tag,EyewitnessReport,Meme,citizenGoPro,50,50
+Tag,EyewitnessReport,Meme,accidentalJournalist,40,55
+Tag,EyewitnessReport,Meme,liveLeakMood,50,70
+Tag,EyewitnessReport,Meme,caughtInHD,40,60
+Tag,EyewitnessReport,Meme,POVReality,30,50
+Tag,EyewitnessReport,Meme,chaosCam,50,65
+Tag,EyewitnessReport,Meme,realityBites,40,55
+Tag,EyewitnessReport,Meme,CNNWontShowThis,60,75
+Tag,EyewitnessReport,Meme,reportModeOn,30,40
+Tag,EyewitnessReport,Meme,bootsOnTheGround,30,45
+Caption,EyewitnessReport,Stealth,Something happened just down the road.,30,30
+Caption,EyewitnessReport,Stealth,"Not sure what I saw, but it wasn't normal.",20,25
+Caption,EyewitnessReport,Stealth,I wasn't planning to post this.,30,30
+Caption,EyewitnessReport,Stealth,The streets feel different today.,20,20
+Caption,EyewitnessReport,Stealth,"Passing by, but couldn't look away.",30,35
+Caption,EyewitnessReport,Stealth,You decide what this means.,30,30
+Caption,EyewitnessReport,Stealth,Unedited. Unexplained.,40,40
+Caption,EyewitnessReport,Stealth,Just so you know.,20,25
+Caption,EyewitnessReport,Stealth,This is what I saw.,30,35
+Caption,EyewitnessReport,Stealth,"Don't ask, just watch.",30,30
+Caption,EyewitnessReport,Amplify,I saw it with my own eyes. This is real.,60,65
+Caption,EyewitnessReport,Amplify,You won't see this on the news.,50,70
+Caption,EyewitnessReport,Amplify,They want us to look away. Don't.,60,75
+Caption,EyewitnessReport,Amplify,Share this before it disappears.,70,80
+Caption,EyewitnessReport,Amplify,They can't hide the truth forever.,60,70
+Caption,EyewitnessReport,Amplify,The world needs to see this.,50,65
+Caption,EyewitnessReport,Amplify,Don't scroll past this.,40,55
+Caption,EyewitnessReport,Amplify,Open your eyes. This is happening.,60,70
+Caption,EyewitnessReport,Amplify,"Our streets, our story.",40,50
+Caption,EyewitnessReport,Amplify,Evidence speaks louder than rumors.,50,60
+Caption,EyewitnessReport,Meme,POV: you saw too much.,60,50
+Caption,EyewitnessReport,Meme,This didn't come from Netflix.,50,55
+Caption,EyewitnessReport,Meme,IRL update: chaos edition.,50,60
+Caption,EyewitnessReport,Meme,Bro just unlocked Side Quest: Witness.,40,50
+Caption,EyewitnessReport,Meme,New patch dropped in the capital.,40,45
+Caption,EyewitnessReport,Meme,Local man discovers reality.,40,40
+Caption,EyewitnessReport,Meme,Not a drill. Not a joke.,50,55
+Caption,EyewitnessReport,Meme,"""This is fine"" energy = 0.",40,50
+Caption,EyewitnessReport,Meme,Street cam but it?€?s personal.,40,45
+Caption,EyewitnessReport,Meme,IRL plot twist moment.,50,55

@@ -1,0 +1,61 @@
+Type,ContentDirection,Style,Text,EngagementValue,RiskValue
+Tag,PoliticalCommentary,Stealth,policyshift,10,35
+Tag,PoliticalCommentary,Stealth,civicupdates,10,30
+Tag,PoliticalCommentary,Stealth,currentaffairs,10,30
+Tag,PoliticalCommentary,Stealth,justasking,10,40
+Tag,PoliticalCommentary,Stealth,midnightthoughts,10,45
+Tag,PoliticalCommentary,Stealth,historylesson,10,35
+Tag,PoliticalCommentary,Stealth,openconversation,10,30
+Tag,PoliticalCommentary,Stealth,criticalreads,10,30
+Tag,PoliticalCommentary,Stealth,leadershipwatch,10,40
+Tag,PoliticalCommentary,Stealth,parliamentmatters,10,35
+Caption,PoliticalCommentary,Stealth,Just wondering if anyone else remembers how things used to be,30,45
+Caption,PoliticalCommentary,Stealth,When did asking questions become dangerous,30,50
+Caption,PoliticalCommentary,Stealth,"Not a rant, just a few thoughts on today¡¯s news",30,40
+Caption,PoliticalCommentary,Stealth,Might be time to reread some history books,30,50
+Caption,PoliticalCommentary,Stealth,Still waiting for that leadership accountability,30,55
+Caption,PoliticalCommentary,Stealth,"Everything is fine, but something still feels off",30,40
+Caption,PoliticalCommentary,Stealth,Policies are changing but no one is voting,30,50
+Caption,PoliticalCommentary,Stealth,Not sure if I should be worried or just tired,30,45
+Caption,PoliticalCommentary,Stealth,Public trust isn¡¯t built on silence,30,55
+Caption,PoliticalCommentary,Stealth,Do they really think we¡¯re not paying attention,30,50
+Tag,PoliticalCommentary,Amplify,standfortruth,10,60
+Tag,PoliticalCommentary,Amplify,speakup,10,65
+Tag,PoliticalCommentary,Amplify,truthmatters,10,70
+Tag,PoliticalCommentary,Amplify,exposethetruth,10,75
+Tag,PoliticalCommentary,Amplify,regimewatch,10,80
+Tag,PoliticalCommentary,Amplify,politicalcrisis,10,70
+Tag,PoliticalCommentary,Amplify,changeiscoming,10,75
+Tag,PoliticalCommentary,Amplify,freedomofspeech,10,65
+Tag,PoliticalCommentary,Amplify,powerofthepeople,10,70
+Tag,PoliticalCommentary,Amplify,truthresists,10,80
+Caption,PoliticalCommentary,Amplify,"No more silence, it¡¯s time to speak the truth",30,75
+Caption,PoliticalCommentary,Amplify,"We see the lies, and we¡¯re not afraid to say it",30,80
+Caption,PoliticalCommentary,Amplify,"This is not governance, this is manipulation",30,85
+Caption,PoliticalCommentary,Amplify,You can¡¯t gaslight a generation,30,85
+Caption,PoliticalCommentary,Amplify,Policies written in fear can¡¯t lead to peace,30,80
+Caption,PoliticalCommentary,Amplify,"The people are watching, and we remember everything",30,75
+Caption,PoliticalCommentary,Amplify,This regime¡¯s mask is slipping every day,30,80
+Caption,PoliticalCommentary,Amplify,"They rewrite the news, but not our memory",30,80
+Caption,PoliticalCommentary,Amplify,Censorship only proves the truth is dangerous,30,85
+Caption,PoliticalCommentary,Amplify,"Your silence will not protect you, but ours will awaken them",30,90
+Tag,PoliticalCommentary,Meme,policyfail,10,55
+Tag,PoliticalCommentary,Meme,leadersbelike,10,60
+Tag,PoliticalCommentary,Meme,bigbrainmove,10,65
+Tag,PoliticalCommentary,Meme,ministryoftruth,10,70
+Tag,PoliticalCommentary,Meme,makeitmakeSense,10,60
+Tag,PoliticalCommentary,Meme,dictatorcore,10,75
+Tag,PoliticalCommentary,Meme,freedomisfunny,10,55
+Tag,PoliticalCommentary,Meme,realitycheck,10,60
+Tag,PoliticalCommentary,Meme,pressXtodoubt,10,65
+Tag,PoliticalCommentary,Meme,susleadership,10,70
+Caption,PoliticalCommentary,Meme,When the policy says 'freedom' but feels like 'surveillance',30,65
+Caption,PoliticalCommentary,Meme,POV: You believed the 9PM news,30,70
+Caption,PoliticalCommentary,Meme,Plot twist: turns out they were the bad guys all along,30,75
+Caption,PoliticalCommentary,Meme,Trust me bro ¡¯ official statement edition,30,75
+Caption,PoliticalCommentary,Meme,"Big words, zero change ¡¯ must be Tuesday",30,70
+Caption,PoliticalCommentary,Meme,"Breaking: Everything is fine, says unelected official",30,75
+Caption,PoliticalCommentary,Meme,Can we get a leadership refund,30,65
+Caption,PoliticalCommentary,Meme,Regime logic: It¡¯s peaceful if you don¡¯t talk,30,70
+Caption,PoliticalCommentary,Meme,This speech brought to you by denial and gaslighting,30,80
+Caption,PoliticalCommentary,Meme,Current mood: one sarcastic clap away from exile,30,85

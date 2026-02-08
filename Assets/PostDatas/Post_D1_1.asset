@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15ab9e43d460854ea340b89b24d80e1, type: 3}
+  m_Name: Post_D1_1
+  m_EditorClassIdentifier: 
+  SourcePlatform: 2
+  PosterName: Hamvatan
+  postImage: {fileID: -8740913549866713781, guid: f6cdbd544348afb48880b947f4214d4e, type: 3}
+  SourceGenre: 1
+  postTime:
+    year: 2022
+    month: 9
+    day: 16
+    hour: 15
+    minute: 37
+    second: 25
+  EventHappenedTime:
+    year: 2022
+    month: 9
+    day: 15
+    hour: 17
+    minute: 30
+    second: 0
+  BriefDescriptionText: Personal expression post from a user protesting against the
+    regime.
+  QuoteFromTheSource: The streets are alive with voices demanding freedom, but the
+    regime is pushing back.
+  Tag1: MahsaAmini
+  Tag2: WomenLifeFreedom
+  Tag3: IranProtests
+  availableFromDay: 1
+  isRealSource: 1
+  PostLeaning: 2
+  suitablePlatforms: 5
+  initialEngagement: 25
+  riskLevel: 180
+  contentDirection: 1
+  tagCaptionDictionary: {fileID: 11400000, guid: 93b30f951d82bc94c9682ba96dbc99f7, type: 2}

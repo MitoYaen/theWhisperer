@@ -1,0 +1,1572 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b9a0cdacb6552f4196fd1b1aa9a0813, type: 3}
+  m_Name: TagCaptionDictionary
+  m_EditorClassIdentifier: 
+  entries:
+  - contentDirection: 0
+    style: 0
+    tags:
+    - text: protestMood
+      engagementValue: 70
+      riskValue: 55
+    - text: bringSnacksNotSilence
+      engagementValue: 65
+      riskValue: 50
+    - text: memeMarch
+      engagementValue: 60
+      riskValue: 45
+    - text: walkItOut
+      engagementValue: 55
+      riskValue: 40
+    - text: protestFitCheck
+      engagementValue: 65
+      riskValue: 50
+    - text: rageWithStyle
+      engagementValue: 60
+      riskValue: 48
+    - text: mySignMyStatement
+      engagementValue: 70
+      riskValue: 55
+    - text: squadUpForChange
+      engagementValue: 75
+      riskValue: 60
+    - text: protestPlaylist
+      engagementValue: 55
+      riskValue: 45
+    - text: memesWithPurpose
+      engagementValue: 65
+      riskValue: 50
+    captions:
+    - text: When the government says no, we say 'lol, new phone who dis?
+      engagementValue: 85
+      riskValue: 60
+    - text: "Who said rebellion can\u2019t be fashionable?"
+      engagementValue: 70
+      riskValue: 55
+    - text: Marching with my protest besties. You coming?
+      engagementValue: 75
+      riskValue: 60
+    - text: "Signs are ready. Playlist is fire. Let\u2019s go."
+      engagementValue: 70
+      riskValue: 50
+    - text: "It\u2019s not a protest. It\u2019s a vibe."
+      engagementValue: 80
+      riskValue: 55
+    - text: Rebellion but make it aesthetic.
+      engagementValue: 65
+      riskValue: 45
+    - text: "They can\u2019t arrest all of us if we\u2019re iconic."
+      engagementValue: 90
+      riskValue: 70
+    - text: I came for the signs, stayed for the unity.
+      engagementValue: 60
+      riskValue: 45
+    - text: Marching into history with sass and purpose.
+      engagementValue: 75
+      riskValue: 55
+    - text: 'Iran''s high score: 0 freedoms. Let''s change that.'
+      engagementValue: 70
+      riskValue: 50
+  - contentDirection: 0
+    style: 1
+    tags:
+    - text: protestNow
+      engagementValue: 80
+      riskValue: 75
+    - text: standTogether
+      engagementValue: 85
+      riskValue: 70
+    - text: raiseYourVoice
+      engagementValue: 90
+      riskValue: 80
+    - text: gatherForJustice
+      engagementValue: 70
+      riskValue: 65
+    - text: fightBack
+      engagementValue: 75
+      riskValue: 80
+    - text: freedomMarch
+      engagementValue: 85
+      riskValue: 78
+    - text: takeTheStreets
+      engagementValue: 95
+      riskValue: 85
+    - text: womanLifeFreedom
+      engagementValue: 100
+      riskValue: 90
+    - text: protestPower
+      engagementValue: 90
+      riskValue: 80
+    - text: noJusticeNoPeace
+      engagementValue: 80
+      riskValue: 70
+    - text: '#EndMoralityPolice'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#FreeTheInnocent'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#NeverBackDown'
+      engagementValue: 90
+      riskValue: 85
+    - text: '#NoTurningBack'
+      engagementValue: 90
+      riskValue: 85
+    - text: '#StopTheMoralityPolice'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#UnitedWeStand'
+      engagementValue: 65
+      riskValue: 50
+    - text: '#UnityForFreedom'
+      engagementValue: 65
+      riskValue: 50
+    - text: '#UnityIsStrength'
+      engagementValue: 65
+      riskValue: 50
+    - text: '#WomenLifeFreedom'
+      engagementValue: 90
+      riskValue: 85
+    captions:
+    - text: Meet us at the square. 5PM. Bring your voice.
+      engagementValue: 100
+      riskValue: 90
+    - text: "This is our moment. Don\u2019t stay silent."
+      engagementValue: 95
+      riskValue: 85
+    - text: "They tried to bury us. But we\u2019re seeds."
+      engagementValue: 85
+      riskValue: 70
+    - text: Come with hope. Come with anger. Come now.
+      engagementValue: 90
+      riskValue: 80
+    - text: History is written by the loud.
+      engagementValue: 80
+      riskValue: 70
+    - text: If not now, when? If not us, who?
+      engagementValue: 85
+      riskValue: 75
+    - text: "We\u2019re not alone. Join the movement."
+      engagementValue: 75
+      riskValue: 65
+    - text: One crowd. One message. One future.
+      engagementValue: 80
+      riskValue: 70
+    - text: "Power belongs to the people. Let\u2019s remind them."
+      engagementValue: 85
+      riskValue: 78
+    - text: We rise as one. We move as all.
+      engagementValue: 90
+      riskValue: 80
+    - text: '"Every person taken by the morality police is a tragedy."'
+      engagementValue: 85
+      riskValue: 90
+    - text: "\"It\uFFFD\uFFFDs time to stop this brutality. We demand justice.\""
+      engagementValue: 85
+      riskValue: 90
+    - text: "\"Strength lies in numbers. Let\uFFFD\uFFFDs rise as one, this fight
+        is for our daughters.\""
+      engagementValue: 65
+      riskValue: 50
+    - text: '"The morality police are taking innocent people every day. How many
+        more lives must be lost for us to rise?"'
+      engagementValue: 85
+      riskValue: 90
+    - text: "\"The regime\uFFFD\uFFFDs fear is our power. #StandFirm\""
+      engagementValue: 90
+      riskValue: 85
+    - text: '"They may try to break us, but we will rise."'
+      engagementValue: 90
+      riskValue: 85
+    - text: "\"This is our fight, together. Don\uFFFD\uFFFDt let fear divide us.\""
+      engagementValue: 65
+      riskValue: 50
+    - text: '"We are the revolution. #NoTurningBack"'
+      engagementValue: 90
+      riskValue: 85
+    - text: "\"We may be divided, but our cause unites us. Don\uFFFD\uFFFDt let fear
+        break us apart.\""
+      engagementValue: 65
+      riskValue: 50
+    - text: "\"We won\uFFFD\uFFFDt let them take any more lives.\""
+      engagementValue: 85
+      riskValue: 90
+  - contentDirection: 0
+    style: 2
+    tags:
+    - text: protestNow
+      engagementValue: 80
+      riskValue: 75
+    - text: standTogether
+      engagementValue: 85
+      riskValue: 70
+    - text: raiseYourVoice
+      engagementValue: 90
+      riskValue: 80
+    - text: gatherForJustice
+      engagementValue: 70
+      riskValue: 65
+    - text: fightBack
+      engagementValue: 75
+      riskValue: 80
+    - text: freedomMarch
+      engagementValue: 85
+      riskValue: 78
+    - text: takeTheStreets
+      engagementValue: 95
+      riskValue: 85
+    - text: womanLifeFreedom
+      engagementValue: 100
+      riskValue: 90
+    - text: protestPower
+      engagementValue: 90
+      riskValue: 80
+    - text: noJusticeNoPeace
+      engagementValue: 80
+      riskValue: 70
+    captions:
+    - text: Meet us at the square. 5PM. Bring your voice.
+      engagementValue: 100
+      riskValue: 90
+    - text: "This is our moment. Don\u2019t stay silent."
+      engagementValue: 95
+      riskValue: 85
+    - text: "They tried to bury us. But we\u2019re seeds."
+      engagementValue: 85
+      riskValue: 70
+    - text: Come with hope. Come with anger. Come now.
+      engagementValue: 90
+      riskValue: 80
+    - text: History is written by the loud.
+      engagementValue: 80
+      riskValue: 70
+    - text: If not now, when? If not us, who?
+      engagementValue: 85
+      riskValue: 75
+    - text: "We\u2019re not alone. Join the movement."
+      engagementValue: 75
+      riskValue: 65
+    - text: One crowd. One message. One future.
+      engagementValue: 80
+      riskValue: 70
+    - text: "Power belongs to the people. Let\u2019s remind them."
+      engagementValue: 85
+      riskValue: 78
+    - text: We rise as one. We move as all.
+      engagementValue: 90
+      riskValue: 80
+  - contentDirection: 1
+    style: 0
+    tags:
+    - text: seenItMyself
+      engagementValue: 20
+      riskValue: 40
+    - text: justPassingBy
+      engagementValue: 10
+      riskValue: 20
+    - text: dailyReality
+      engagementValue: 10
+      riskValue: 30
+    - text: noFilterToday
+      engagementValue: 20
+      riskValue: 35
+    - text: fromTheGround
+      engagementValue: 30
+      riskValue: 50
+    - text: stayAlert
+      engagementValue: 20
+      riskValue: 40
+    - text: urbanNoise
+      engagementValue: 10
+      riskValue: 15
+    - text: momentCaptured
+      engagementValue: 30
+      riskValue: 45
+    - text: streetsTalking
+      engagementValue: 20
+      riskValue: 40
+    - text: anotherNormalDay
+      engagementValue: 10
+      riskValue: 25
+    captions:
+    - text: Something happened just down the road.
+      engagementValue: 30
+      riskValue: 30
+    - text: Not sure what I saw, but it wasn't normal.
+      engagementValue: 20
+      riskValue: 25
+    - text: I wasn't planning to post this.
+      engagementValue: 30
+      riskValue: 30
+    - text: The streets feel different today.
+      engagementValue: 20
+      riskValue: 20
+    - text: Passing by, but couldn't look away.
+      engagementValue: 30
+      riskValue: 35
+    - text: You decide what this means.
+      engagementValue: 30
+      riskValue: 30
+    - text: Unedited. Unexplained.
+      engagementValue: 40
+      riskValue: 40
+    - text: Just so you know.
+      engagementValue: 20
+      riskValue: 25
+    - text: This is what I saw.
+      engagementValue: 30
+      riskValue: 35
+    - text: Don't ask, just watch.
+      engagementValue: 30
+      riskValue: 30
+  - contentDirection: 1
+    style: 1
+    tags:
+    - text: realFootage
+      engagementValue: 40
+      riskValue: 65
+    - text: witnessReport
+      engagementValue: 30
+      riskValue: 60
+    - text: truthUnfiltered
+      engagementValue: 40
+      riskValue: 70
+    - text: thisJustHappened
+      engagementValue: 30
+      riskValue: 55
+    - text: rawReality
+      engagementValue: 20
+      riskValue: 60
+    - text: seenWithMyEyes
+      engagementValue: 30
+      riskValue: 60
+    - text: directFromScene
+      engagementValue: 40
+      riskValue: 70
+    - text: noMoreLies
+      engagementValue: 30
+      riskValue: 65
+    - text: heardAndSeen
+      engagementValue: 20
+      riskValue: 50
+    - text: visibleTruth
+      engagementValue: 40
+      riskValue: 65
+    - text: '#Protest'
+      engagementValue: 90
+      riskValue: 85
+    captions:
+    - text: I saw it with my own eyes. This is real.
+      engagementValue: 60
+      riskValue: 65
+    - text: You won't see this on the news.
+      engagementValue: 50
+      riskValue: 70
+    - text: They want us to look away. Don't.
+      engagementValue: 60
+      riskValue: 75
+    - text: Share this before it disappears.
+      engagementValue: 70
+      riskValue: 80
+    - text: They can't hide the truth forever.
+      engagementValue: 60
+      riskValue: 70
+    - text: The world needs to see this.
+      engagementValue: 50
+      riskValue: 65
+    - text: Don't scroll past this.
+      engagementValue: 40
+      riskValue: 55
+    - text: Open your eyes. This is happening.
+      engagementValue: 60
+      riskValue: 70
+    - text: Our streets, our story.
+      engagementValue: 40
+      riskValue: 50
+    - text: Evidence speaks louder than rumors.
+      engagementValue: 50
+      riskValue: 60
+    - text: '"The streets are alive with voices demanding freedom, but the regime
+        is pushing back. We stand for our rights."'
+      engagementValue: 90
+      riskValue: 85
+  - contentDirection: 1
+    style: 2
+    tags:
+    - text: citizenGoPro
+      engagementValue: 50
+      riskValue: 50
+    - text: accidentalJournalist
+      engagementValue: 40
+      riskValue: 55
+    - text: liveLeakMood
+      engagementValue: 50
+      riskValue: 70
+    - text: caughtInHD
+      engagementValue: 40
+      riskValue: 60
+    - text: POVReality
+      engagementValue: 30
+      riskValue: 50
+    - text: chaosCam
+      engagementValue: 50
+      riskValue: 65
+    - text: realityBites
+      engagementValue: 40
+      riskValue: 55
+    - text: CNNWontShowThis
+      engagementValue: 60
+      riskValue: 75
+    - text: reportModeOn
+      engagementValue: 30
+      riskValue: 40
+    - text: bootsOnTheGround
+      engagementValue: 30
+      riskValue: 45
+    captions:
+    - text: 'POV: you saw too much.'
+      engagementValue: 60
+      riskValue: 50
+    - text: This didn't come from Netflix.
+      engagementValue: 50
+      riskValue: 55
+    - text: 'IRL update: chaos edition.'
+      engagementValue: 50
+      riskValue: 60
+    - text: 'Bro just unlocked Side Quest: Witness.'
+      engagementValue: 40
+      riskValue: 50
+    - text: New patch dropped in the capital.
+      engagementValue: 40
+      riskValue: 45
+    - text: Local man discovers reality.
+      engagementValue: 40
+      riskValue: 40
+    - text: Not a drill. Not a joke.
+      engagementValue: 50
+      riskValue: 55
+    - text: '"This is fine" energy = 0.'
+      engagementValue: 40
+      riskValue: 50
+    - text: "Street cam but it?\uFFFD?s personal."
+      engagementValue: 40
+      riskValue: 45
+    - text: IRL plot twist moment.
+      engagementValue: 50
+      riskValue: 55
+  - contentDirection: 2
+    style: 0
+    tags:
+    - text: watchquietly
+      engagementValue: 20
+      riskValue: 30
+    - text: offlinewhispers
+      engagementValue: 10
+      riskValue: 20
+    - text: deletedagain
+      engagementValue: 20
+      riskValue: 40
+    - text: vanishedvoices
+      engagementValue: 10
+      riskValue: 30
+    - text: lostinthefeed
+      engagementValue: 10
+      riskValue: 25
+    - text: shadowshared
+      engagementValue: 20
+      riskValue: 35
+    - text: mutedmoments
+      engagementValue: 10
+      riskValue: 15
+    - text: silencedbutnotgone
+      engagementValue: 20
+      riskValue: 40
+    - text: privateposting
+      engagementValue: 10
+      riskValue: 10
+    - text: ghostedtruth
+      engagementValue: 10
+      riskValue: 25
+    - text: '#CensorshipTrap'
+      engagementValue: 65
+      riskValue: 60
+    - text: '#DigitalResistance'
+      engagementValue: 80
+      riskValue: 70
+    - text: '#EncryptedFreedom'
+      engagementValue: 70
+      riskValue: 60
+    - text: '#FightInTheShadows'
+      engagementValue: 70
+      riskValue: 60
+    - text: '#Freedom'
+      engagementValue: 70
+      riskValue: 60
+    - text: '#StaySafe'
+      engagementValue: 70
+      riskValue: 60
+    - text: '#StayStrong'
+      engagementValue: 70
+      riskValue: 60
+    - text: '#WeAreEverywhere'
+      engagementValue: 70
+      riskValue: 60
+    captions:
+    - text: It disappeared an hour after I posted
+      engagementValue: 40
+      riskValue: 35
+    - text: No idea why this was taken down
+      engagementValue: 30
+      riskValue: 30
+    - text: Trying again, maybe this time it'll stay
+      engagementValue: 30
+      riskValue: 35
+    - text: "They won\uFFFD\uFFFDt let this stay up for long"
+      engagementValue: 40
+      riskValue: 40
+    - text: Let's hope this one survives
+      engagementValue: 30
+      riskValue: 30
+    - text: Share quietly, stay loud
+      engagementValue: 30
+      riskValue: 25
+    - text: For your eyes before it vanishes
+      engagementValue: 30
+      riskValue: 30
+    - text: Was live, now gone
+      engagementValue: 30
+      riskValue: 35
+    - text: Post got wiped. Here's a re-up
+      engagementValue: 40
+      riskValue: 45
+    - text: If it disappears, you know why
+      engagementValue: 40
+      riskValue: 50
+    - text: '"Censorship is real, but we are smarter."'
+      engagementValue: 70
+      riskValue: 60
+    - text: "\"Fear can\uFFFD\uFFFDt stop us. #WeAreEverywhere\""
+      engagementValue: 70
+      riskValue: 60
+    - text: '"Never let the government see your face. VPN for protection."'
+      engagementValue: 70
+      riskValue: 60
+    - text: '"The eyes of the regime are everywhere, but so are we. #FightInTheShadows"'
+      engagementValue: 70
+      riskValue: 60
+    - text: '"They are watching, but we are everywhere. The more they crack down,
+        the more we resist."'
+      engagementValue: 70
+      riskValue: 60
+    - text: '"We are the unseen force. Stay anonymous. #DigitalWarriors"'
+      engagementValue: 70
+      riskValue: 60
+    - text: '"Your safety is your first priority. Use a VPN!"'
+      engagementValue: 70
+      riskValue: 60
+  - contentDirection: 2
+    style: 1
+    tags:
+    - text: stopcensorship
+      engagementValue: 40
+      riskValue: 65
+    - text: freeinternet
+      engagementValue: 30
+      riskValue: 60
+    - text: uncensorediran
+      engagementValue: 30
+      riskValue: 65
+    - text: bannedbutback
+      engagementValue: 30
+      riskValue: 70
+    - text: resistcensorship
+      engagementValue: 30
+      riskValue: 75
+    - text: theyhidewepost
+      engagementValue: 30
+      riskValue: 70
+    - text: fightthefirewall
+      engagementValue: 30
+      riskValue: 75
+    - text: restoreconnection
+      engagementValue: 20
+      riskValue: 55
+    - text: iraninternetblackout
+      engagementValue: 30
+      riskValue: 80
+    - text: truthblocked
+      engagementValue: 30
+      riskValue: 70
+    captions:
+    - text: They're blocking truth in real time
+      engagementValue: 50
+      riskValue: 75
+    - text: Another blackout, another day silenced
+      engagementValue: 50
+      riskValue: 70
+    - text: We fight through firewalls
+      engagementValue: 50
+      riskValue: 65
+    - text: "Let the world hear what they\uFFFD\uFFFDre hiding"
+      engagementValue: 50
+      riskValue: 80
+    - text: "Your silence won\uFFFD\uFFFDt stop us"
+      engagementValue: 50
+      riskValue: 70
+    - text: The internet is their leash. Cut it
+      engagementValue: 40
+      riskValue: 75
+    - text: We are the voice beyond the blackout
+      engagementValue: 50
+      riskValue: 70
+    - text: "They can\uFFFD\uFFFDt erase all of us"
+      engagementValue: 50
+      riskValue: 65
+    - text: Still here. Still speaking
+      engagementValue: 40
+      riskValue: 60
+    - text: You can block the net, not the truth
+      engagementValue: 50
+      riskValue: 75
+  - contentDirection: 2
+    style: 2
+    tags:
+    - text: oopswrongvpn
+      engagementValue: 30
+      riskValue: 50
+    - text: postbeforeitspoof
+      engagementValue: 30
+      riskValue: 60
+    - text: 404freedomnotfound
+      engagementValue: 30
+      riskValue: 65
+    - text: loltheydeletedit
+      engagementValue: 30
+      riskValue: 55
+    - text: proxygang
+      engagementValue: 30
+      riskValue: 45
+    - text: reloadandpray
+      engagementValue: 20
+      riskValue: 40
+    - text: tunneltruth
+      engagementValue: 30
+      riskValue: 50
+    - text: ripnet
+      engagementValue: 20
+      riskValue: 45
+    - text: notavailablehere
+      engagementValue: 30
+      riskValue: 55
+    - text: f5resistance
+      engagementValue: 20
+      riskValue: 40
+    captions:
+    - text: Post got Thanos-snapped again
+      engagementValue: 40
+      riskValue: 55
+    - text: VPN on. Reality unlocked
+      engagementValue: 40
+      riskValue: 50
+    - text: "Guess what\uFFFD\uFFFDs gone again?"
+      engagementValue: 40
+      riskValue: 50
+    - text: 'Censorship speedrun record: 2 min'
+      engagementValue: 40
+      riskValue: 60
+    - text: 'Me: posts truth. Gov: delete'
+      engagementValue: 40
+      riskValue: 55
+    - text: Who needs Netflix when censorship drama is live?
+      engagementValue: 30
+      riskValue: 50
+    - text: Ctrl+C Ctrl+V until it sticks
+      engagementValue: 30
+      riskValue: 45
+    - text: IranNet.exe has stopped working
+      engagementValue: 30
+      riskValue: 50
+    - text: Firewall can't meme block
+      engagementValue: 30
+      riskValue: 45
+    - text: Deleting this won't help you
+      engagementValue: 40
+      riskValue: 60
+  - contentDirection: 3
+    style: 0
+    tags:
+    - text: policyshift
+      engagementValue: 10
+      riskValue: 35
+    - text: civicupdates
+      engagementValue: 10
+      riskValue: 30
+    - text: currentaffairs
+      engagementValue: 10
+      riskValue: 30
+    - text: justasking
+      engagementValue: 10
+      riskValue: 40
+    - text: midnightthoughts
+      engagementValue: 10
+      riskValue: 45
+    - text: historylesson
+      engagementValue: 10
+      riskValue: 35
+    - text: openconversation
+      engagementValue: 10
+      riskValue: 30
+    - text: criticalreads
+      engagementValue: 10
+      riskValue: 30
+    - text: leadershipwatch
+      engagementValue: 10
+      riskValue: 40
+    - text: parliamentmatters
+      engagementValue: 10
+      riskValue: 35
+    - text: '#CensorshipResist'
+      engagementValue: 75
+      riskValue: 80
+    - text: '#StopTheDestruction'
+      engagementValue: 75
+      riskValue: 80
+    - text: '#StopTheProtests'
+      engagementValue: 75
+      riskValue: 80
+    captions:
+    - text: Just wondering if anyone else remembers how things used to be
+      engagementValue: 30
+      riskValue: 45
+    - text: When did asking questions become dangerous
+      engagementValue: 30
+      riskValue: 50
+    - text: "Not a rant, just a few thoughts on today\uFFFD\uFFFDs news"
+      engagementValue: 30
+      riskValue: 40
+    - text: Might be time to reread some history books
+      engagementValue: 30
+      riskValue: 50
+    - text: Still waiting for that leadership accountability
+      engagementValue: 30
+      riskValue: 55
+    - text: Everything is fine, but something still feels off
+      engagementValue: 30
+      riskValue: 40
+    - text: Policies are changing but no one is voting
+      engagementValue: 30
+      riskValue: 50
+    - text: Not sure if I should be worried or just tired
+      engagementValue: 30
+      riskValue: 45
+    - text: "Public trust isn\uFFFD\uFFFDt built on silence"
+      engagementValue: 30
+      riskValue: 55
+    - text: "Do they really think we\uFFFD\uFFFDre not paying attention"
+      engagementValue: 30
+      riskValue: 50
+    - text: '"Destruction is never the answer. We need peace, not chaos."'
+      engagementValue: 75
+      riskValue: 80
+    - text: '"Innocent lives are being lost."'
+      engagementValue: 75
+      riskValue: 80
+    - text: '"The truth is subtle. Can you read between the lines?"'
+      engagementValue: 75
+      riskValue: 80
+  - contentDirection: 3
+    style: 1
+    tags:
+    - text: standfortruth
+      engagementValue: 10
+      riskValue: 60
+    - text: speakup
+      engagementValue: 10
+      riskValue: 65
+    - text: truthmatters
+      engagementValue: 10
+      riskValue: 70
+    - text: exposethetruth
+      engagementValue: 10
+      riskValue: 75
+    - text: regimewatch
+      engagementValue: 10
+      riskValue: 80
+    - text: politicalcrisis
+      engagementValue: 10
+      riskValue: 70
+    - text: changeiscoming
+      engagementValue: 10
+      riskValue: 75
+    - text: freedomofspeech
+      engagementValue: 10
+      riskValue: 65
+    - text: powerofthepeople
+      engagementValue: 10
+      riskValue: 70
+    - text: truthresists
+      engagementValue: 10
+      riskValue: 80
+    - text: '#IranEconomy'
+      engagementValue: 55
+      riskValue: 40
+    captions:
+    - text: "No more silence, it\uFFFD\uFFFDs time to speak the truth"
+      engagementValue: 30
+      riskValue: 75
+    - text: "We see the lies, and we\uFFFD\uFFFDre not afraid to say it"
+      engagementValue: 30
+      riskValue: 80
+    - text: This is not governance, this is manipulation
+      engagementValue: 30
+      riskValue: 85
+    - text: "You can\uFFFD\uFFFDt gaslight a generation"
+      engagementValue: 30
+      riskValue: 85
+    - text: "Policies written in fear can\uFFFD\uFFFDt lead to peace"
+      engagementValue: 30
+      riskValue: 80
+    - text: The people are watching, and we remember everything
+      engagementValue: 30
+      riskValue: 75
+    - text: "This regime\uFFFD\uFFFDs mask is slipping every day"
+      engagementValue: 30
+      riskValue: 80
+    - text: They rewrite the news, but not our memory
+      engagementValue: 30
+      riskValue: 80
+    - text: Censorship only proves the truth is dangerous
+      engagementValue: 30
+      riskValue: 85
+    - text: Your silence will not protect you, but ours will awaken them
+      engagementValue: 30
+      riskValue: 90
+  - contentDirection: 3
+    style: 2
+    tags:
+    - text: policyfail
+      engagementValue: 10
+      riskValue: 55
+    - text: leadersbelike
+      engagementValue: 10
+      riskValue: 60
+    - text: bigbrainmove
+      engagementValue: 10
+      riskValue: 65
+    - text: ministryoftruth
+      engagementValue: 10
+      riskValue: 70
+    - text: makeitmakeSense
+      engagementValue: 10
+      riskValue: 60
+    - text: dictatorcore
+      engagementValue: 10
+      riskValue: 75
+    - text: freedomisfunny
+      engagementValue: 10
+      riskValue: 55
+    - text: realitycheck
+      engagementValue: 10
+      riskValue: 60
+    - text: pressXtodoubt
+      engagementValue: 10
+      riskValue: 65
+    - text: susleadership
+      engagementValue: 10
+      riskValue: 70
+    captions:
+    - text: When the policy says 'freedom' but feels like 'surveillance'
+      engagementValue: 30
+      riskValue: 65
+    - text: 'POV: You believed the 9PM news'
+      engagementValue: 30
+      riskValue: 70
+    - text: 'Plot twist: turns out they were the bad guys all along'
+      engagementValue: 30
+      riskValue: 75
+    - text: "Trust me bro \uFFFD\uFFFD official statement edition"
+      engagementValue: 30
+      riskValue: 75
+    - text: "Big words, zero change \uFFFD\uFFFD must be Tuesday"
+      engagementValue: 30
+      riskValue: 70
+    - text: 'Breaking: Everything is fine, says unelected official'
+      engagementValue: 30
+      riskValue: 75
+    - text: Can we get a leadership refund
+      engagementValue: 30
+      riskValue: 65
+    - text: "Regime logic: It\uFFFD\uFFFDs peaceful if you don\uFFFD\uFFFDt talk"
+      engagementValue: 30
+      riskValue: 70
+    - text: This speech brought to you by denial and gaslighting
+      engagementValue: 30
+      riskValue: 80
+    - text: 'Current mood: one sarcastic clap away from exile'
+      engagementValue: 30
+      riskValue: 85
+  - contentDirection: 4
+    style: 0
+    tags:
+    - text: globaleyes
+      engagementValue: 20
+      riskValue: 25
+    - text: weneedpeace
+      engagementValue: 10
+      riskValue: 15
+    - text: sharedstruggles
+      engagementValue: 20
+      riskValue: 20
+    - text: fromafar
+      engagementValue: 10
+      riskValue: 10
+    - text: commonvoices
+      engagementValue: 10
+      riskValue: 15
+    - text: lookcloser
+      engagementValue: 10
+      riskValue: 10
+    - text: worldwatches
+      engagementValue: 20
+      riskValue: 20
+    - text: everywherehurts
+      engagementValue: 10
+      riskValue: 15
+    - text: unitedweneed
+      engagementValue: 10
+      riskValue: 20
+    - text: whispersacrossborders
+      engagementValue: 10
+      riskValue: 10
+    - text: '#IranRevolution'
+      engagementValue: 80
+      riskValue: 70
+    - text: '#StandUpForFreedom'
+      engagementValue: 80
+      riskValue: 70
+    captions:
+    - text: "You don\uFFFD\uFFFDt have to be local to feel the pain"
+      engagementValue: 30
+      riskValue: 30
+    - text: Even distant hearts can break
+      engagementValue: 30
+      riskValue: 20
+    - text: Silence echoes everywhere
+      engagementValue: 30
+      riskValue: 25
+    - text: Pain recognizes no borders
+      engagementValue: 30
+      riskValue: 30
+    - text: Some things hurt us all
+      engagementValue: 30
+      riskValue: 25
+    - text: "We\uFFFD\uFFFDve seen this before, haven\uFFFD\uFFFDt we?"
+      engagementValue: 30
+      riskValue: 15
+    - text: Another place, same sorrow
+      engagementValue: 30
+      riskValue: 20
+    - text: What happens there matters here
+      engagementValue: 30
+      riskValue: 30
+    - text: From one protest to another, solidarity lives
+      engagementValue: 30
+      riskValue: 35
+    - text: Watching, feeling, standing still but not silent
+      engagementValue: 30
+      riskValue: 25
+    - text: '"The protests are growing, and the world is watching."'
+      engagementValue: 80
+      riskValue: 70
+    - text: '"The regime thinks they can stop us with fear. We will not be silenced."'
+      engagementValue: 80
+      riskValue: 70
+    - text: '"They can imprison our bodies, but not our spirits."'
+      engagementValue: 80
+      riskValue: 70
+  - contentDirection: 4
+    style: 1
+    tags:
+    - text: standwithiran
+      engagementValue: 30
+      riskValue: 40
+    - text: globalfreedom
+      engagementValue: 30
+      riskValue: 35
+    - text: freedomhasnofrontiers
+      engagementValue: 30
+      riskValue: 30
+    - text: togetherwerise
+      engagementValue: 30
+      riskValue: 35
+    - text: worldwithiran
+      engagementValue: 30
+      riskValue: 40
+    - text: iranrevolution
+      engagementValue: 30
+      riskValue: 50
+    - text: justiceeverywhere
+      engagementValue: 30
+      riskValue: 30
+    - text: unitedforchange
+      engagementValue: 30
+      riskValue: 35
+    - text: globalsupport
+      engagementValue: 30
+      riskValue: 30
+    - text: onefightoneworld
+      engagementValue: 30
+      riskValue: 40
+    captions:
+    - text: The world stands with Iran
+      engagementValue: 90
+      riskValue: 45
+    - text: From Tehran to Toronto, we march as one
+      engagementValue: 90
+      riskValue: 50
+    - text: Oppression anywhere is a threat everywhere
+      engagementValue: 90
+      riskValue: 60
+    - text: Your fight is our fight
+      engagementValue: 90
+      riskValue: 55
+    - text: We raise our voices for yours
+      engagementValue: 90
+      riskValue: 50
+    - text: "Borders won\uFFFD\uFFFDt silence solidarity"
+      engagementValue: 90
+      riskValue: 40
+    - text: No regime can outmatch global unity
+      engagementValue: 90
+      riskValue: 60
+    - text: "Iran\uFFFD\uFFFDs struggle is the world\uFFFD\uFFFDs cry for freedom"
+      engagementValue: 90
+      riskValue: 55
+    - text: Global resistance starts with awareness
+      engagementValue: 90
+      riskValue: 45
+    - text: We march together, no matter where we are
+      engagementValue: 90
+      riskValue: 50
+  - contentDirection: 4
+    style: 2
+    tags:
+    - text: iranisnotalone
+      engagementValue: 20
+      riskValue: 30
+    - text: fromnyctotehran
+      engagementValue: 20
+      riskValue: 35
+    - text: solidaritywave
+      engagementValue: 20
+      riskValue: 30
+    - text: globalrallymode
+      engagementValue: 20
+      riskValue: 25
+    - text: hashtagsforchange
+      engagementValue: 20
+      riskValue: 30
+    - text: tiktokforjustice
+      engagementValue: 20
+      riskValue: 35
+    - text: protestpassport
+      engagementValue: 20
+      riskValue: 30
+    - text: borderlessbacklash
+      engagementValue: 20
+      riskValue: 35
+    - text: zoomsolidarity
+      engagementValue: 20
+      riskValue: 25
+    - text: freedomvibes
+      engagementValue: 20
+      riskValue: 30
+    captions:
+    - text: Retweeting till the regime crumbles
+      engagementValue: 90
+      riskValue: 65
+    - text: Posting memes, building revolutions
+      engagementValue: 90
+      riskValue: 60
+    - text: 'Solidarity: now available in HD'
+      engagementValue: 90
+      riskValue: 55
+    - text: From NYC with love (and Wi-Fi)
+      engagementValue: 90
+      riskValue: 50
+    - text: Justice trending globally
+      engagementValue: 90
+      riskValue: 60
+    - text: Tag your freedom fighter friends
+      engagementValue: 90
+      riskValue: 50
+    - text: Zooming into justice across borders
+      engagementValue: 90
+      riskValue: 55
+    - text: We stan revolutions everywhere
+      engagementValue: 90
+      riskValue: 60
+    - text: Protest power, now international edition
+      engagementValue: 90
+      riskValue: 55
+    - text: Freedom has no borders. Neither does Wi-Fi
+      engagementValue: 90
+      riskValue: 50
+  - contentDirection: 5
+    style: 0
+    tags:
+    - text: fallenvoices
+      engagementValue: 20
+      riskValue: 40
+    - text: quiettribute
+      engagementValue: 20
+      riskValue: 30
+    - text: remembrance
+      engagementValue: 30
+      riskValue: 35
+    - text: neverforgotten
+      engagementValue: 30
+      riskValue: 40
+    - text: silentloss
+      engagementValue: 20
+      riskValue: 30
+    - text: echoesremain
+      engagementValue: 20
+      riskValue: 35
+    - text: beyondtheveil
+      engagementValue: 10
+      riskValue: 25
+    - text: inhername
+      engagementValue: 30
+      riskValue: 40
+    - text: withyoualways
+      engagementValue: 20
+      riskValue: 35
+    - text: unseenheroes
+      engagementValue: 30
+      riskValue: 45
+    captions:
+    - text: We carry memories stronger than silence
+      engagementValue: 40
+      riskValue: 50
+    - text: They left too soon, but not forgotten
+      engagementValue: 30
+      riskValue: 40
+    - text: For those we lost, we continue forward
+      engagementValue: 40
+      riskValue: 50
+    - text: What we remember, they can't erase
+      engagementValue: 30
+      riskValue: 45
+    - text: "Her name is not a whisper, it\uFFFD\uFFFDs a promise"
+      engagementValue: 50
+      riskValue: 55
+    - text: A life taken, a cause reborn
+      engagementValue: 40
+      riskValue: 55
+    - text: Some lights never fade, even when broken
+      engagementValue: 30
+      riskValue: 45
+    - text: If grief had a voice, it would be this
+      engagementValue: 30
+      riskValue: 40
+    - text: Every step is for her
+      engagementValue: 30
+      riskValue: 40
+    - text: We speak because she cannot
+      engagementValue: 40
+      riskValue: 50
+  - contentDirection: 5
+    style: 1
+    tags:
+    - text: sayhername
+      engagementValue: 40
+      riskValue: 60
+    - text: fightforher
+      engagementValue: 40
+      riskValue: 65
+    - text: justiceforniloufar
+      engagementValue: 50
+      riskValue: 70
+    - text: womanlifefreedom
+      engagementValue: 60
+      riskValue: 75
+    - text: theycantkillusall
+      engagementValue: 50
+      riskValue: 80
+    - text: shediedforus
+      engagementValue: 50
+      riskValue: 70
+    - text: heroineofhope
+      engagementValue: 40
+      riskValue: 60
+    - text: bloodforfreedom
+      engagementValue: 60
+      riskValue: 85
+    - text: martyrsneverdie
+      engagementValue: 50
+      riskValue: 80
+    - text: thisisforher
+      engagementValue: 40
+      riskValue: 65
+    - text: '#EndTheViolence'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#FightForJustice'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#ForNiloufar'
+      engagementValue: 90
+      riskValue: 85
+    - text: '#InMemoryOfNiloofar'
+      engagementValue: 75
+      riskValue: 80
+    - text: '#Martyrs'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#NeverForget'
+      engagementValue: 90
+      riskValue: 85
+    - text: '#RememberThem'
+      engagementValue: 85
+      riskValue: 90
+    - text: '#SpreadTheTruth'
+      engagementValue: 90
+      riskValue: 85
+    - text: '#ViralActivism'
+      engagementValue: 90
+      riskValue: 85
+    - text: '#ViralChange'
+      engagementValue: 90
+      riskValue: 85
+    captions:
+    - text: She died for freedom, we live to fight
+      engagementValue: 70
+      riskValue: 80
+    - text: Her death ignited a nation
+      engagementValue: 60
+      riskValue: 75
+    - text: They thought it was the end. It was the beginning
+      engagementValue: 70
+      riskValue: 80
+    - text: We march because she fell
+      engagementValue: 60
+      riskValue: 70
+    - text: "She\uFFFD\uFFFDs not gone. She\uFFFD\uFFFDs the reason"
+      engagementValue: 60
+      riskValue: 65
+    - text: You can kill a person, not a revolution
+      engagementValue: 70
+      riskValue: 80
+    - text: Her name is louder than their bullets
+      engagementValue: 70
+      riskValue: 85
+    - text: One martyr, a million voices
+      engagementValue: 70
+      riskValue: 85
+    - text: We rise on the shoulders of the fallen
+      engagementValue: 60
+      riskValue: 75
+    - text: You killed her. We will not forget
+      engagementValue: 70
+      riskValue: 80
+    - text: "\"Activism goes viral. Let\uFFFD\uFFFDs make our voices heard.\""
+      engagementValue: 90
+      riskValue: 85
+    - text: '"Another protestor taken. Another life lost. How many more must be sacrificed?"'
+      engagementValue: 85
+      riskValue: 90
+    - text: '"Each life lost is a call to action. #RememberThem"'
+      engagementValue: 85
+      riskValue: 90
+    - text: "\"Follow in Mahsa\uFFFD\uFFFDs footsteps, let her death not be in vain.\""
+      engagementValue: 90
+      riskValue: 85
+    - text: "\"I\uFFFD\uFFFDm doing my part for change by taking part in the challenge.\""
+      engagementValue: 90
+      riskValue: 85
+    - text: '"Revolution through the screen. Join us."'
+      engagementValue: 90
+      riskValue: 85
+    - text: '"The fight for justice continues. We fight for the ones taken."'
+      engagementValue: 90
+      riskValue: 85
+    - text: "\"They may have taken Niloufar, but they can\uFFFD\uFFFDt take our spirit.\""
+      engagementValue: 90
+      riskValue: 85
+    - text: "\"This is for you, Niloufar. We won\uFFFD\uFFFDt forget.\""
+      engagementValue: 90
+      riskValue: 85
+    - text: "\"We keep fighting for those we\uFFFD\uFFFDve lost. #Martyrs\""
+      engagementValue: 85
+      riskValue: 90
+    - text: '"We will not forget their names. #FightForJustice"'
+      engagementValue: 85
+      riskValue: 90
+  - contentDirection: 5
+    style: 2
+    tags:
+    - text: ghostofresistance
+      engagementValue: 30
+      riskValue: 60
+    - text: deadbutviral
+      engagementValue: 40
+      riskValue: 65
+    - text: hauntingthem
+      engagementValue: 30
+      riskValue: 55
+    - text: justiceghost
+      engagementValue: 30
+      riskValue: 50
+    - text: revengefrombeyond
+      engagementValue: 30
+      riskValue: 60
+    - text: sayhernamechallenge
+      engagementValue: 40
+      riskValue: 70
+    - text: spirituprising
+      engagementValue: 40
+      riskValue: 65
+    - text: niloufarwasright
+      engagementValue: 50
+      riskValue: 70
+    - text: posthumouspower
+      engagementValue: 30
+      riskValue: 60
+    - text: freethefallen
+      engagementValue: 40
+      riskValue: 65
+    captions:
+    - text: Dead but trending harder than ever
+      engagementValue: 70
+      riskValue: 75
+    - text: They killed her, and made her immortal
+      engagementValue: 70
+      riskValue: 80
+    - text: "She\uFFFD\uFFFDs haunting your hashtags now"
+      engagementValue: 60
+      riskValue: 70
+    - text: Martyr status unlocked
+      engagementValue: 50
+      riskValue: 65
+    - text: "She\uFFFD\uFFFDs watching. And you\uFFFD\uFFFDre scared"
+      engagementValue: 60
+      riskValue: 70
+    - text: You made her a legend. Congrats
+      engagementValue: 70
+      riskValue: 75
+    - text: "That\uFFFD\uFFFDs not a ghost, it\uFFFD\uFFFDs a movement"
+      engagementValue: 60
+      riskValue: 70
+    - text: This post brought to you by someone you silenced
+      engagementValue: 60
+      riskValue: 75
+    - text: 'Niloufar: 1, Oppressors: 0'
+      engagementValue: 70
+      riskValue: 75
+    - text: Next martyr drops at midnight
+      engagementValue: 60
+      riskValue: 70
+  - contentDirection: 6
+    style: 0
+    tags:
+    - text: alternativeview
+      engagementValue: 20
+      riskValue: 25
+    - text: hiddenfacts
+      engagementValue: 20
+      riskValue: 30
+    - text: digdeeper
+      engagementValue: 20
+      riskValue: 35
+    - text: whattheydontshow
+      engagementValue: 20
+      riskValue: 40
+    - text: quietresistance
+      engagementValue: 10
+      riskValue: 25
+    - text: subtletruth
+      engagementValue: 20
+      riskValue: 30
+    - text: filterthis
+      engagementValue: 10
+      riskValue: 20
+    - text: otherangle
+      engagementValue: 10
+      riskValue: 25
+    - text: rethinkthis
+      engagementValue: 20
+      riskValue: 35
+    - text: softsignal
+      engagementValue: 10
+      riskValue: 20
+    captions:
+    - text: "Sometimes the loudest voices aren\uFFFD\uFFFDt telling the whole story"
+      engagementValue: 30
+      riskValue: 40
+    - text: Truth can be quiet. Listen closely
+      engagementValue: 30
+      riskValue: 35
+    - text: "You saw one version. There\uFFFD\uFFFDs always another"
+      engagementValue: 30
+      riskValue: 45
+    - text: "What if the real story isn\uFFFD\uFFFDt trending?"
+      engagementValue: 30
+      riskValue: 40
+    - text: Double-check. Triple-think
+      engagementValue: 20
+      riskValue: 30
+    - text: "The truth isn\uFFFD\uFFFDt always loud"
+      engagementValue: 30
+      riskValue: 35
+    - text: They want you to look there, not here
+      engagementValue: 20
+      riskValue: 40
+    - text: "There\uFFFD\uFFFDs more behind the silence"
+      engagementValue: 30
+      riskValue: 35
+    - text: "Don\uFFFD\uFFFDt trust every headline"
+      engagementValue: 30
+      riskValue: 45
+    - text: "This didn\uFFFD\uFFFDt make the news for a reason"
+      engagementValue: 20
+      riskValue: 30
+  - contentDirection: 6
+    style: 1
+    tags:
+    - text: fakecoverage
+      engagementValue: 30
+      riskValue: 60
+    - text: exposebias
+      engagementValue: 30
+      riskValue: 55
+    - text: misinfoalert
+      engagementValue: 30
+      riskValue: 50
+    - text: truthmatters
+      engagementValue: 20
+      riskValue: 45
+    - text: propagandawatch
+      engagementValue: 30
+      riskValue: 60
+    - text: correctthenarrative
+      engagementValue: 20
+      riskValue: 50
+    - text: spinexposed
+      engagementValue: 20
+      riskValue: 55
+    - text: factsoverfear
+      engagementValue: 20
+      riskValue: 40
+    - text: manipulatedmedia
+      engagementValue: 30
+      riskValue: 60
+    - text: donotbesilenced
+      engagementValue: 20
+      riskValue: 45
+    captions:
+    - text: This is not journalism. This is spin
+      engagementValue: 40
+      riskValue: 60
+    - text: Catch the lie before it spreads
+      engagementValue: 40
+      riskValue: 55
+    - text: Stop falling for staged stories
+      engagementValue: 30
+      riskValue: 60
+    - text: Real truth. Not edited facts
+      engagementValue: 40
+      riskValue: 50
+    - text: "They publish what they\uFFFD\uFFFDre told to"
+      engagementValue: 30
+      riskValue: 60
+    - text: We see through your media tricks
+      engagementValue: 30
+      riskValue: 50
+    - text: That footage was old. The lie is fresh
+      engagementValue: 30
+      riskValue: 55
+    - text: When the media becomes the story, trust is broken
+      engagementValue: 30
+      riskValue: 60
+    - text: Misinformation kills movements
+      engagementValue: 30
+      riskValue: 55
+    - text: Correct the lie before it becomes truth
+      engagementValue: 30
+      riskValue: 50
+  - contentDirection: 6
+    style: 2
+    tags:
+    - text: yesterdaysnews
+      engagementValue: 20
+      riskValue: 30
+    - text: stagedagain
+      engagementValue: 20
+      riskValue: 35
+    - text: mediafail
+      engagementValue: 30
+      riskValue: 40
+    - text: oopswrongclip
+      engagementValue: 30
+      riskValue: 45
+    - text: recyclednews
+      engagementValue: 20
+      riskValue: 30
+    - text: sameoldtricks
+      engagementValue: 30
+      riskValue: 35
+    - text: misinfoLOL
+      engagementValue: 20
+      riskValue: 40
+    - text: trustissues
+      engagementValue: 20
+      riskValue: 35
+    - text: clownreporting
+      engagementValue: 30
+      riskValue: 45
+    - text: newsparody
+      engagementValue: 30
+      riskValue: 40
+    captions:
+    - text: "That\uFFFD\uFFFDs not today\uFFFD\uFFFDs protest, that\uFFFD\uFFFDs
+        last year\uFFFD\uFFFDs weather report"
+      engagementValue: 40
+      riskValue: 45
+    - text: 'Breaking: Media forgets to update the file name'
+      engagementValue: 40
+      riskValue: 50
+    - text: 'This just in: fake again'
+      engagementValue: 30
+      riskValue: 45
+    - text: 'Next up: recycled outrage'
+      engagementValue: 30
+      riskValue: 40
+    - text: Insert dramatic music to distract from the lies
+      engagementValue: 30
+      riskValue: 45
+    - text: "Congrats, that\uFFFD\uFFFDs a stock photo"
+      engagementValue: 30
+      riskValue: 50
+    - text: Another day, another miscaptioned riot
+      engagementValue: 30
+      riskValue: 45
+    - text: "Might as well use AI next time, it\uFFFD\uFFFDll lie cleaner"
+      engagementValue: 40
+      riskValue: 50
+    - text: 'Media vs Reality: who wore it better?'
+      engagementValue: 40
+      riskValue: 50
+    - text: When the meme is more accurate than the article
+      engagementValue: 40
+      riskValue: 45

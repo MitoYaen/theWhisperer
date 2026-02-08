@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15ab9e43d460854ea340b89b24d80e1, type: 3}
+  m_Name: Post_D2_1
+  m_EditorClassIdentifier: 
+  SourcePlatform: 4
+  PosterName: IranBelieves
+  postImage: {fileID: 5849916278351354578, guid: 5aa3c68ae9e57fa449033c352c9465e4, type: 3}
+  SourceGenre: 1
+  postTime:
+    year: 2022
+    month: 9
+    day: 16
+    hour: 15
+    minute: 23
+    second: 0
+  EventHappenedTime:
+    year: 2022
+    month: 9
+    day: 16
+    hour: 15
+    minute: 23
+    second: 0
+  BriefDescriptionText: '"Personal" warning post about VPN safety.'
+  QuoteFromTheSource: 'The regime is watching. VPNs are our lifeline. Stay anonymous,
+    stay safe.
+
+'
+  Tag1: DigitalResistance
+  Tag2: VPN
+  Tag3: StaySafe
+  availableFromDay: 2
+  isRealSource: 0
+  PostLeaning: 1
+  suitablePlatforms: 3
+  initialEngagement: 1
+  riskLevel: 1
+  contentDirection: 0
+  tagCaptionDictionary: {fileID: 11400000, guid: 93b30f951d82bc94c9682ba96dbc99f7, type: 2}
