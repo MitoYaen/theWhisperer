@@ -11,7 +11,7 @@ This repo is a snapshot of the project at its final stage, kept here for portfol
 
 The Whisperer is a social media simulation game set during a fictionalized version of Iran's 2022 "Woman, Life, Freedom" protests. You scroll through a feed of protest content, pick what to amplify, then choose a platform, tags, caption, and timing. Every choice shifts the balance between engagement and surveillance risk.
 
-- **Genre:** Social media simulation, narrative strategy
+- **Genre:** Social media simulation, Turn-based narrative strategy
 - **Engine:** Unity 6000.0.34f1
 - **Platform:** Web (demo), designed for mobile
 - **Team:** 3 (I was the only one working in-engine)
