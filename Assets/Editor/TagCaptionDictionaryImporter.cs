@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEditor;
 using System.IO;
 using System.Collections.Generic;
-using System.Linq;
 
 #if UNITY_EDITOR
 public class TagCaptionDictionaryImporter : EditorWindow
@@ -15,17 +14,6 @@ public class TagCaptionDictionaryImporter : EditorWindow
     private Vector2 previewScrollPosition;
     private List<string[]> previewData = new List<string[]>();
     private int previewLimit = 10;
-
-    // CSV column indices for easy reference
-    private enum CSVColumns
-    {
-        Type = 0,
-        ContentDirection = 1,
-        Style = 2,
-        Text = 3,
-        EngagementValue = 4,
-        RiskValue = 5
-    }
 
     [MenuItem("Tools/Import TagCaptionDictionary from CSV")]
     public static void ShowWindow()
@@ -103,20 +91,18 @@ public class TagCaptionDictionaryImporter : EditorWindow
 
         if (string.IsNullOrEmpty(content)) return;
 
-        using (StringReader reader = new StringReader(content))
+        List<string[]> records;
+        List<string> errors;
+        if (!TagCaptionCsv.TryReadRecords(content, out records, out errors))
         {
-            string line;
-            int count = 0;
-
-            while ((line = reader.ReadLine()) != null && count < previewLimit)
-            {
-                previewData.Add(ParseCSVLine(line));
-                count++;
-            }
+            EditorUtility.DisplayDialog("Invalid CSV", string.Join("\n", errors), "OK");
+            return;
         }
+        previewData.Add(TagCaptionCsv.Header.Split(','));
+        int first = records.Count > 0 && TagCaptionCsv.IsHeader(records[0]) ? 1 : 0;
+        for (int i = first; i < records.Count && previewData.Count <= previewLimit; i++)
+            previewData.Add(records[i]);
     }
-
-
 
     private string GetCSVContent()
     {
@@ -168,262 +154,44 @@ public class TagCaptionDictionaryImporter : EditorWindow
             return;
         }
 
-        string content = GetCSVContent();
-        if (string.IsNullOrEmpty(content))
-        {
-            EditorUtility.DisplayDialog("Error", "Could not read CSV file.", "OK");
-            return;
-        }
-
-        // Create a dictionary for quick lookups of existing entries
-        Dictionary<TagCaptionDictionary.ContentDirection, Dictionary<TagCaptionDictionary.Style, TagCaptionDictionary.TagCaptionEntry>> entriesLookup =
-            new Dictionary<TagCaptionDictionary.ContentDirection, Dictionary<TagCaptionDictionary.Style, TagCaptionDictionary.TagCaptionEntry>>();
-
-        // Initialize or clear the entries if not appending
-        if (!appendData)
-        {
-            targetDictionary.entries.Clear();
-        }
-        else
-        {
-            // If appending, build a lookup dictionary for existing entries
-            foreach (var entry in targetDictionary.entries)
-            {
-                if (!entriesLookup.ContainsKey(entry.contentDirection))
-                {
-                    entriesLookup[entry.contentDirection] = new Dictionary<TagCaptionDictionary.Style, TagCaptionDictionary.TagCaptionEntry>();
-                }
-                entriesLookup[entry.contentDirection][entry.style] = entry;
-            }
-        }
-
-        int importedCount = 0;
-        int lineNumber = 0;
-        List<string> errors = new List<string>();
-
-        using (StringReader reader = new StringReader(content))
-        {
-            string line;
-
-            // Skip header line
-            reader.ReadLine();
-            lineNumber++;
-
-            while ((line = reader.ReadLine()) != null)
-            {
-                lineNumber++;
-                if (string.IsNullOrWhiteSpace(line)) continue;
-
-                string[] values = ParseCSVLine(line);
-                if (values.Length < 6)
-                {
-                    errors.Add($"Line {lineNumber}: Not enough columns. Expected 6, got {values.Length}");
-                    continue;
-                }
-
-                try
-                {
-                    // Get or create the entry for this ContentDirection and Style
-                    TagCaptionDictionary.ContentDirection contentDirection;
-                    TagCaptionDictionary.Style style;
-
-                    if (!TryParseEnum(values[(int)CSVColumns.ContentDirection], out contentDirection))
-                    {
-                        errors.Add($"Line {lineNumber}: Invalid ContentDirection '{values[(int)CSVColumns.ContentDirection]}'");
-                        continue;
-                    }
-
-                    if (!TryParseEnum(values[(int)CSVColumns.Style], out style))
-                    {
-                        errors.Add($"Line {lineNumber}: Invalid Style '{values[(int)CSVColumns.Style]}'");
-                        continue;
-                    }
-
-                    // Get or create entry
-                    TagCaptionDictionary.TagCaptionEntry entry = GetOrCreateEntry(entriesLookup, contentDirection, style);
-
-                    // Determine if this is a Tag or Caption
-                    string type = values[(int)CSVColumns.Type].Trim();
-                    string text = values[(int)CSVColumns.Text].Trim();
-
-                    int engagementValue;
-                    float riskValue;
-
-                    if (!int.TryParse(values[(int)CSVColumns.EngagementValue], out engagementValue))
-                    {
-                        errors.Add($"Line {lineNumber}: Invalid EngagementValue '{values[(int)CSVColumns.EngagementValue]}'");
-                        continue;
-                    }
-
-                    if (!float.TryParse(values[(int)CSVColumns.RiskValue], out riskValue))
-                    {
-                        errors.Add($"Line {lineNumber}: Invalid RiskValue '{values[(int)CSVColumns.RiskValue]}'");
-                        continue;
-                    }
-
-                    if (type.Equals("Tag", System.StringComparison.OrdinalIgnoreCase))
-                    {
-                        // Add Tag
-                        TagCaptionDictionary.TagData tagData = new TagCaptionDictionary.TagData
-                        {
-                            text = text,
-                            engagementValue = engagementValue,
-                            riskValue = riskValue
-                        };
-
-                        // Skip duplicate tags
-                        if (!entry.tags.Any(t => t.text == text))
-                        {
-                            entry.tags.Add(tagData);
-                            importedCount++;
-                        }
-                    }
-                    else if (type.Equals("Caption", System.StringComparison.OrdinalIgnoreCase))
-                    {
-                        // Add Caption
-                        TagCaptionDictionary.CaptionData captionData = new TagCaptionDictionary.CaptionData
-                        {
-                            text = text,
-                            engagementValue = engagementValue,
-                            riskValue = riskValue
-                        };
-
-                        // Skip duplicate captions
-                        if (!entry.captions.Any(c => c.text == text))
-                        {
-                            entry.captions.Add(captionData);
-                            importedCount++;
-                        }
-                    }
-                    else
-                    {
-                        errors.Add($"Line {lineNumber}: Invalid Type '{type}'. Must be 'Tag' or 'Caption'");
-                    }
-                }
-                catch (System.Exception ex)
-                {
-                    errors.Add($"Line {lineNumber}: Error processing line - {ex.Message}");
-                }
-            }
-        }
-
-        // Save the changes to the target dictionary
-        EditorUtility.SetDirty(targetDictionary);
-        AssetDatabase.SaveAssets();
-
-        // Display results
-        if (errors.Count > 0)
-        {
-            string errorMessage = $"Imported {importedCount} items with {errors.Count} errors:\n\n" + string.Join("\n", errors);
-            EditorUtility.DisplayDialog("Import Completed with Errors", errorMessage, "OK");
-        }
-        else
-        {
-            EditorUtility.DisplayDialog("Import Successful", $"Successfully imported {importedCount} items.", "OK");
-        }
-    }
-
-    private TagCaptionDictionary.TagCaptionEntry GetOrCreateEntry(
-        Dictionary<TagCaptionDictionary.ContentDirection, Dictionary<TagCaptionDictionary.Style, TagCaptionDictionary.TagCaptionEntry>> lookup,
-        TagCaptionDictionary.ContentDirection direction,
-        TagCaptionDictionary.Style style)
-    {
-        // Check if entry already exists
-        if (lookup.ContainsKey(direction) && lookup[direction].ContainsKey(style))
-        {
-            return lookup[direction][style];
-        }
-
-        // Find if entry exists in the target dictionary
-        TagCaptionDictionary.TagCaptionEntry existingEntry = targetDictionary.entries
-            .FirstOrDefault(e => e.contentDirection == direction && e.style == style);
-
-        if (existingEntry != null)
-        {
-            if (!lookup.ContainsKey(direction))
-            {
-                lookup[direction] = new Dictionary<TagCaptionDictionary.Style, TagCaptionDictionary.TagCaptionEntry>();
-            }
-            lookup[direction][style] = existingEntry;
-            return existingEntry;
-        }
-
-        // Create new entry
-        TagCaptionDictionary.TagCaptionEntry newEntry = new TagCaptionDictionary.TagCaptionEntry
-        {
-            contentDirection = direction,
-            style = style,
-            tags = new List<TagCaptionDictionary.TagData>(),
-            captions = new List<TagCaptionDictionary.CaptionData>()
-        };
-
-        targetDictionary.entries.Add(newEntry);
-
-        // Add to lookup for future reference
-        if (!lookup.ContainsKey(direction))
-        {
-            lookup[direction] = new Dictionary<TagCaptionDictionary.Style, TagCaptionDictionary.TagCaptionEntry>();
-        }
-        lookup[direction][style] = newEntry;
-
-        return newEntry;
-    }
-
-    private bool TryParseEnum<T>(string value, out T result) where T : System.Enum
-    {
         try
         {
-            result = (T)System.Enum.Parse(typeof(T), value, true);
-            return true;
+            int importedCount;
+            List<string> errors;
+            if (!TryImport(targetDictionary, GetCSVContent(), appendData, out importedCount, out errors))
+            {
+                EditorUtility.DisplayDialog("Import Rejected", "Original data was preserved; nothing was saved.\n\n" + string.Join("\n", errors), "OK");
+                return;
+            }
+            EditorUtility.DisplayDialog("Import Successful", $"Successfully imported {importedCount} items.", "OK");
         }
-        catch
+        catch (System.Exception ex)
         {
-            result = default(T);
-            return false;
+            EditorUtility.DisplayDialog("Import Failed", ex.Message, "OK");
         }
     }
 
-    private string[] ParseCSVLine(string line)
+    public static bool TryImport(TagCaptionDictionary target, string content, bool append,
+        out int importedCount, out List<string> errors)
     {
-        List<string> result = new List<string>();
-        bool inQuotes = false;
-        System.Text.StringBuilder currentValue = new System.Text.StringBuilder();
-
-        for (int i = 0; i < line.Length; i++)
+        importedCount = 0;
+        errors = new List<string>();
+        if (target == null)
         {
-            char c = line[i];
-
-            if (c == '"')
-            {
-                if (inQuotes && i + 1 < line.Length && line[i + 1] == '"')
-                {
-                    // Double quotes inside quotes - add a single quote
-                    currentValue.Append('"');
-                    i++;
-                }
-                else
-                {
-                    // Toggle quote state
-                    inQuotes = !inQuotes;
-                }
-            }
-            else if (c == ',' && !inQuotes)
-            {
-                // End of value
-                result.Add(currentValue.ToString());
-                currentValue.Clear();
-            }
-            else
-            {
-                // Regular character
-                currentValue.Append(c);
-            }
+            errors.Add("Please select a target TagCaptionDictionary asset.");
+            return false;
         }
+        List<TagCaptionDictionary.TagCaptionEntry> staged;
+        if (!TagCaptionCsv.TryStage(content, target.entries, append, out staged, out importedCount, out errors))
+            return false;
 
-        // Add the last value
-        result.Add(currentValue.ToString());
-
-        return result.ToArray();
+        // No original lists, dirty flags or saved assets are touched before validation succeeds.
+        Undo.RecordObject(target, "Import TagCaption CSV");
+        target.entries = staged;
+        target.RebuildLookup();
+        EditorUtility.SetDirty(target);
+        AssetDatabase.SaveAssets();
+        return true;
     }
 }
 #endif

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <DefineConstants>UNITY_EDITOR;CSV_STANDALONE_TESTS</DefineConstants>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>9.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="UnityApiDoubles.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="../../Assets/Scripts/Post/TagCaptionDictionary.cs" Link="Production/TagCaptionDictionary.cs" />
+    <Compile Include="../../Assets/Editor/TagCaptionCsv.cs" Link="Production/TagCaptionCsv.cs" />
+    <Compile Include="../../Assets/Editor/TagCaptionDictionaryImporter.cs" Link="Production/TagCaptionDictionaryImporter.cs" />
+    <Compile Include="../../Assets/Editor/TagCaptionDictionaryExporter.cs" Link="Production/TagCaptionDictionaryExporter.cs" />
+    <Compile Include="../../Assets/Editor/Tests/TagCaptionCsvRegressionTests.cs" Link="Tests/TagCaptionCsvRegressionTests.cs" />
+  </ItemGroup>
+</Project>

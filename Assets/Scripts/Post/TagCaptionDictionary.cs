@@ -48,10 +48,22 @@ public class TagCaptionDictionary : ScriptableObject
 
     private void OnEnable()
     {
-        BuildLookup();
+        RebuildLookup();
+#if UNITY_EDITOR
+        UnityEditor.Undo.undoRedoPerformed -= RebuildLookup;
+        UnityEditor.Undo.undoRedoPerformed += RebuildLookup;
+#endif
     }
 
-    private void BuildLookup()
+#if UNITY_EDITOR
+    private void OnDisable()
+    {
+        UnityEditor.Undo.undoRedoPerformed -= RebuildLookup;
+    }
+#endif
+
+    /// <summary>Refresh cached lists after a validated editor import or Undo/Redo.</summary>
+    public void RebuildLookup()
     {
         lookup = new Dictionary<ContentDirection, Dictionary<Style, TagCaptionEntry>>();
 

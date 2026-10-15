@@ -1,7 +1,5 @@
 using UnityEngine;
 using UnityEditor;
-using System.IO;
-using System.Text;
 using System.Collections.Generic;
 
 #if UNITY_EDITOR
@@ -9,7 +7,6 @@ public class TagCaptionDictionaryExporter : EditorWindow
 {
     private TagCaptionDictionary sourceDictionary;
     private string exportPath = "";
-    private bool includeHeaders = true;
     private bool exportTagsSelected = true;
     private bool exportCaptionsSelected = true;
 
@@ -45,7 +42,7 @@ public class TagCaptionDictionaryExporter : EditorWindow
         EditorGUILayout.Space();
         EditorGUILayout.LabelField("Export Options", EditorStyles.boldLabel);
 
-        includeHeaders = EditorGUILayout.Toggle("Include Headers", includeHeaders);
+        EditorGUILayout.LabelField("CSV Header", TagCaptionCsv.Header);
 
         EditorGUILayout.BeginHorizontal();
         EditorGUILayout.LabelField("Export Content Types:", GUILayout.Width(150));
@@ -99,47 +96,9 @@ public class TagCaptionDictionaryExporter : EditorWindow
 
         try
         {
-            StringBuilder csv = new StringBuilder();
-
-            // Add headers
-            if (includeHeaders)
-            {
-                csv.AppendLine("Type,ContentDirection,Style,Text,EngagementValue,RiskValue");
-            }
-
-            int exportedItems = 0;
-
-            // Process all entries
-            foreach (var entry in sourceDictionary.entries)
-            {
-                string contentDirection = entry.contentDirection.ToString();
-                string style = entry.style.ToString();
-
-                // Export tags
-                if (exportTagsSelected)
-                {
-                    foreach (var tag in entry.tags)
-                    {
-                        string line = FormatCSVLine("Tag", contentDirection, style, tag.text, tag.engagementValue, tag.riskValue);
-                        csv.AppendLine(line);
-                        exportedItems++;
-                    }
-                }
-
-                // Export captions
-                if (exportCaptionsSelected)
-                {
-                    foreach (var caption in entry.captions)
-                    {
-                        string line = FormatCSVLine("Caption", contentDirection, style, caption.text, caption.engagementValue, caption.riskValue);
-                        csv.AppendLine(line);
-                        exportedItems++;
-                    }
-                }
-            }
-
-            // Write to file
-            File.WriteAllText(exportPath, csv.ToString(), System.Text.Encoding.UTF8);
+            int exportedItems;
+            TagCaptionCsv.WriteFile(exportPath, sourceDictionary.entries,
+                exportTagsSelected, exportCaptionsSelected, out exportedItems);
             EditorUtility.DisplayDialog("Export Successful", $"Successfully exported {exportedItems} items to CSV.", "OK");
         }
         catch (System.Exception ex)
@@ -148,14 +107,5 @@ public class TagCaptionDictionaryExporter : EditorWindow
         }
     }
 
-    private string FormatCSVLine(string type, string contentDirection, string style, string text, int engagementValue, float riskValue)
-    {
-        // Escape text properly for CSV
-        string escapedText = text.Contains(",") || text.Contains("\"") || text.Contains("\n")
-            ? "\"" + text.Replace("\"", "\"\"") + "\""
-            : text;
-
-        return $"{type},{contentDirection},{style},{escapedText},{engagementValue},{riskValue}";
-    }
 }
 #endif
