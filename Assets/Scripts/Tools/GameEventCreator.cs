@@ -4,7 +4,7 @@ using System.IO;
 using System.Collections.Generic;
 
 #if UNITY_EDITOR
-// Tool for creating and managing GameEvent data for first day events
+// Day 1 authoring tool
 public class GameEventCreator : MonoBehaviour
 {
     [Header("First Day Events")]
@@ -14,7 +14,6 @@ public class GameEventCreator : MonoBehaviour
     public MorningReportUI targetMorningReport;
     public bool overwriteExistingEvents = false;
 
-    // Inspector fields for creating new events
     [Header("New Event")]
     public string eventTitle = "New Event";
     public string eventDescription = "Description of the event";
@@ -23,7 +22,6 @@ public class GameEventCreator : MonoBehaviour
     public float influenceImpact = 0f;
     public float riskImpact = 0f;
 
-    // Add event from inspector data
     public void AddEvent()
     {
         GameEvent newEvent = new GameEvent(
@@ -37,7 +35,6 @@ public class GameEventCreator : MonoBehaviour
 
         firstDayEvents.Add(newEvent);
 
-        // Reset fields
         eventTitle = "New Event";
         eventDescription = "Description of the event";
         eventType = GameEvent.EventType.ExternalEvent;
@@ -48,7 +45,6 @@ public class GameEventCreator : MonoBehaviour
         Debug.Log("Added new event to first day events list");
     }
 
-    // Remove event at specific index
     public void RemoveEvent(int index)
     {
         if (index >= 0 && index < firstDayEvents.Count)
@@ -58,7 +54,6 @@ public class GameEventCreator : MonoBehaviour
         }
     }
 
-    // Apply events to MorningReportUI
     public void ApplyEventsToMorningReport()
     {
         if (targetMorningReport == null)
@@ -67,7 +62,7 @@ public class GameEventCreator : MonoBehaviour
             return;
         }
 
-        // Check if we should override existing events
+        // Leave populated reports alone unless overwrite is enabled
         SerializedObject serializedObject = new SerializedObject(targetMorningReport);
         SerializedProperty firstDayEventsProperty = serializedObject.FindProperty("firstDayEvents");
 
@@ -75,10 +70,8 @@ public class GameEventCreator : MonoBehaviour
         {
             if (overwriteExistingEvents || firstDayEventsProperty.arraySize == 0)
             {
-                // Clear existing events
                 firstDayEventsProperty.ClearArray();
 
-                // Add our events
                 for (int i = 0; i < firstDayEvents.Count; i++)
                 {
                     firstDayEventsProperty.arraySize++;
@@ -86,7 +79,6 @@ public class GameEventCreator : MonoBehaviour
 
                     GameEvent gameEvent = firstDayEvents[i];
 
-                    // Set properties of the event
                     eventProperty.FindPropertyRelative("title").stringValue = gameEvent.title;
                     eventProperty.FindPropertyRelative("description").stringValue = gameEvent.description;
                     eventProperty.FindPropertyRelative("eventType").enumValueIndex = (int)gameEvent.eventType;
@@ -97,7 +89,6 @@ public class GameEventCreator : MonoBehaviour
 
                 serializedObject.ApplyModifiedProperties();
 
-                // Also set the flag to show first day report
                 SerializedProperty showFirstDayProperty = serializedObject.FindProperty("showReportOnFirstDay");
                 if (showFirstDayProperty != null && firstDayEvents.Count > 0)
                 {
@@ -119,7 +110,6 @@ public class GameEventCreator : MonoBehaviour
     }
 }
 
-// Custom editor for GameEventCreator
 [CustomEditor(typeof(GameEventCreator))]
 public class GameEventCreatorEditor : Editor
 {
@@ -129,12 +119,10 @@ public class GameEventCreatorEditor : Editor
     {
         GameEventCreator creator = (GameEventCreator)target;
 
-        // Draw default inspector excluding the list
         DrawPropertiesExcluding(serializedObject, "firstDayEvents");
 
         EditorGUILayout.Space();
 
-        // Field for creating new events
         EditorGUILayout.LabelField("Create New Event", EditorStyles.boldLabel);
         creator.eventTitle = EditorGUILayout.TextField("Title", creator.eventTitle);
         creator.eventDescription = EditorGUILayout.TextArea(creator.eventDescription, GUILayout.Height(60));
@@ -150,7 +138,6 @@ public class GameEventCreatorEditor : Editor
 
         EditorGUILayout.Space();
 
-        // Display the list of events
         EditorGUILayout.LabelField("First Day Events", EditorStyles.boldLabel);
 
         showEventDetails = EditorGUILayout.Foldout(showEventDetails, "Show Event Details");
@@ -193,13 +180,11 @@ public class GameEventCreatorEditor : Editor
 
         EditorGUILayout.Space();
 
-        // Apply to MorningReportUI
         if (GUILayout.Button("Apply to Morning Report"))
         {
             creator.ApplyEventsToMorningReport();
         }
 
-        // Save changes
         serializedObject.ApplyModifiedProperties();
     }
 }

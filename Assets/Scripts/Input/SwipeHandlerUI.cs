@@ -3,17 +3,17 @@ using UnityEngine.EventSystems;
 
 public class SwipeHandlerUI : MonoBehaviour, IPointerDownHandler, IPointerUpHandler, IDragHandler
 {
-    public PostData postData; // Associated data with the UI image
+    public PostData postData;
     private SwipeReceiver swipeReceiver;
 
     private RectTransform rectTransform;
-    private Vector2 startPos; // Initial anchored position
+    private Vector2 startPos;
     private Vector2 dragStartPos;
     private Vector2 dragCurrentPos;
 
     private bool isDragging = false;
-    private float swipeThreshold = 100f; // Minimum swipe distance to trigger
-    private float returnSpeed = 5f; // Speed for returning to original position
+    private float swipeThreshold = 100f;
+    private float returnSpeed = 5f;
 
     [Range(0f, 100f)]
     [SerializeField] private float distanceScale = 10f;
@@ -24,16 +24,16 @@ public class SwipeHandlerUI : MonoBehaviour, IPointerDownHandler, IPointerUpHand
     void Start()
     {
         rectTransform = GetComponent<RectTransform>();
-        //startPos = rectTransform.anchoredPosition; // Store initial UI position
+        // Match the overlay resting position
         startPos = new Vector2(0, -400);
-        swipeReceiver = FindObjectOfType<SwipeReceiver>(); // Find SwipeReceiver in the scene
+        swipeReceiver = FindObjectOfType<SwipeReceiver>();
     }
 
     public void OnPointerDown(PointerEventData eventData)
     {
         isDragging = true;
-        dragStartPos = eventData.position; // Record the initial touch position
-        StopAllCoroutines(); // Stop any return animations
+        dragStartPos = eventData.position;
+        StopAllCoroutines(); // Interrupt the snap-back when grabbed again
         GameUtils.Log("Pointer Down",debugSwipe);
     }
 
@@ -44,7 +44,7 @@ public class SwipeHandlerUI : MonoBehaviour, IPointerDownHandler, IPointerUpHand
             Vector2 localPointerPos;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(
                 rectTransform.parent as RectTransform, eventData.position, eventData.pressEventCamera, out localPointerPos);
-            rectTransform.anchoredPosition = localPointerPos; // Move UI element accordingly
+            rectTransform.anchoredPosition = localPointerPos;
             GameUtils.Log("Dragging", debugSwipe);
         }
     }
@@ -66,16 +66,16 @@ public class SwipeHandlerUI : MonoBehaviour, IPointerDownHandler, IPointerUpHand
             if (Mathf.Abs(swipeVector.x) > Mathf.Abs(swipeVector.y))
             {
                 if (swipeVector.x > swipeThresholdX)
-                    OnSwipeRight(); // Swipe right
+                    OnSwipeRight();
                 else if (swipeVector.x < -swipeThresholdX)
-                    OnSwipeLeft(); // Swipe left
+                    OnSwipeLeft();
             }
             else
             {
                 if (swipeVector.y > swipeThresholdY)
-                    OnSwipeUp(); // Swipe up
+                    OnSwipeUp();
                 else if (swipeVector.y < -swipeThresholdY)
-                    OnSwipeDown(); // Swipe down
+                    OnSwipeDown();
             }
         }
         else

@@ -3,32 +3,24 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Manages tutorial popups and guides the player through the game basics
-/// </summary>
 public class TutorialPopupsManager : MonoBehaviour
 {
-    // Singleton instance
     public static TutorialPopupsManager Instance { get; private set; }
 
-    // References
     public TimeManager timeManager;
     public ScrollingFeed scrollingFeed;
     public PlayerStatus playerStatus;
 
-    // Tutorial states
     private bool introTutorialShown = false;
     private bool riskTutorialShown = false;
     private bool platformTutorialShown = false;
     private bool tagTutorialShown = false;
     private bool postingTutorialShown = false;
 
-    // Tutorial settings
     [Header("Tutorial Settings")]
     public bool enableTutorials = true;
     public float delayBetweenTutorials = 0.5f;
 
-    // Optional tutorial highlight objects
     [Header("Tutorial Highlights")]
     public GameObject scrollFeedHighlight;
     public GameObject riskMeterHighlight;
@@ -37,7 +29,6 @@ public class TutorialPopupsManager : MonoBehaviour
 
     private void Awake()
     {
-        // Singleton pattern
         if (Instance == null)
         {
             Instance = this;
@@ -49,27 +40,23 @@ public class TutorialPopupsManager : MonoBehaviour
             return;
         }
 
-        // Find references if not assigned
         if (timeManager == null) timeManager = FindObjectOfType<TimeManager>();
         if (scrollingFeed == null) scrollingFeed = FindObjectOfType<ScrollingFeed>();
         if (playerStatus == null) playerStatus = FindObjectOfType<PlayerStatus>();
 
-        // Hide highlight objects initially
         HideAllHighlights();
     }
 
     private void Start()
     {
-        // Subscribe to events
         if (timeManager != null)
         {
             timeManager.OnDayStarted += CheckFirstDayTutorial;
         }
 
-        // If we're in day 1, check if we should show intro tutorial
         if (timeManager != null && timeManager.currentDay == 1 && enableTutorials)
         {
-            StartCoroutine(ShowIntroTutorialAfterDelay(2f)); // Slight delay to let the game initialize
+            StartCoroutine(ShowIntroTutorialAfterDelay(2f)); // Let the scene initialize first
         }
     }
 
@@ -81,7 +68,6 @@ public class TutorialPopupsManager : MonoBehaviour
         }
     }
 
-    // Check if we should show first day tutorial
     private void CheckFirstDayTutorial()
     {
         if (!enableTutorials) return;
@@ -91,14 +77,12 @@ public class TutorialPopupsManager : MonoBehaviour
         }
     }
 
-    // Show introduction tutorial with delay
     private IEnumerator ShowIntroTutorialAfterDelay(float delay)
     {
         yield return new WaitForSeconds(delay);
         ShowIntroTutorial();
     }
 
-    // Show the introduction tutorial sequence
     public void ShowIntroTutorial()
     {
         if (introTutorialShown || !enableTutorials) return;
@@ -106,13 +90,11 @@ public class TutorialPopupsManager : MonoBehaviour
 
         if (PopupManager.Instance != null)
         {
-            // Welcome popup
             PopupManager.Instance.ShowMessage(
                 "Welcome to your role as a digital activist in Iran. Your mission is to spread awareness while managing your risk level.",
                 "Tutorial",
                 "NEXT",
                 () => {
-                    // Second popup - game overview
                     PopupManager.Instance.ShowMessage(
                         "In this game, you'll navigate the dangerous world of digital activism under an oppressive regime. Your choices have consequences.",
                         "Tutorial",
@@ -124,12 +106,10 @@ public class TutorialPopupsManager : MonoBehaviour
         }
     }
 
-    // Show tutorial about scrolling feed
     public void ShowScrollingFeedTutorial()
     {
         if (!enableTutorials) return;
 
-        // Show scrolling feed highlight if available
         if (scrollFeedHighlight != null) scrollFeedHighlight.SetActive(true);
 
         PopupManager.Instance.ShowMessage(
@@ -137,40 +117,34 @@ public class TutorialPopupsManager : MonoBehaviour
             "Tutorial",
             "NEXT",
             () => {
-                // Hide highlight after user continues
                 if (scrollFeedHighlight != null) scrollFeedHighlight.SetActive(false);
                 ShowRiskTutorial();
             }
         );
     }
 
-    // Show tutorial about risk management
     public void ShowRiskTutorial()
     {
         if (riskTutorialShown || !enableTutorials) return;
         riskTutorialShown = true;
 
-        // Show risk meter highlight if available
         if (riskMeterHighlight != null) riskMeterHighlight.SetActive(true);
 
         PopupManager.Instance.ShowWarning(
             "CAUTION: Each post carries risk. If your risk level reaches 100%, your account will be banned and the game ends. Monitor your risk level carefully!",
             "I UNDERSTAND",
             () => {
-                // Hide highlight after user continues
                 if (riskMeterHighlight != null) riskMeterHighlight.SetActive(false);
                 ShowPlatformTutorial();
             }
         );
     }
 
-    // Show tutorial about platforms
     public void ShowPlatformTutorial()
     {
         if (platformTutorialShown || !enableTutorials) return;
         platformTutorialShown = true;
 
-        // Show platform select highlight if available
         if (platformSelectHighlight != null) platformSelectHighlight.SetActive(true);
 
         PopupManager.Instance.ShowMessage(
@@ -178,20 +152,17 @@ public class TutorialPopupsManager : MonoBehaviour
             "Tutorial",
             "NEXT",
             () => {
-                // Hide highlight after user continues
                 if (platformSelectHighlight != null) platformSelectHighlight.SetActive(false);
                 ShowTagTutorial();
             }
         );
     }
 
-    // Show tutorial about tags
     public void ShowTagTutorial()
     {
         if (tagTutorialShown || !enableTutorials) return;
         tagTutorialShown = true;
 
-        // Show tag select highlight if available
         if (tagSelectHighlight != null) tagSelectHighlight.SetActive(true);
 
         PopupManager.Instance.ShowMessage(
@@ -199,14 +170,12 @@ public class TutorialPopupsManager : MonoBehaviour
             "Tutorial",
             "NEXT",
             () => {
-                // Hide highlight after user continues
                 if (tagSelectHighlight != null) tagSelectHighlight.SetActive(false);
                 ShowFinalTutorial();
             }
         );
     }
 
-    // Show final tutorial message
     public void ShowFinalTutorial()
     {
         if (postingTutorialShown || !enableTutorials) return;
@@ -219,7 +188,6 @@ public class TutorialPopupsManager : MonoBehaviour
         );
     }
 
-    // Show a contextual tutorial about risk when player reaches certain thresholds
     public void ShowRiskThresholdTutorial(float riskLevel)
     {
         if (!enableTutorials) return;
@@ -240,7 +208,6 @@ public class TutorialPopupsManager : MonoBehaviour
         }
     }
 
-    // Show tutorial about a specific feature when player first uses it
     public void ShowFeatureTutorial(string featureType)
     {
         if (!enableTutorials) return;
@@ -272,7 +239,6 @@ public class TutorialPopupsManager : MonoBehaviour
         }
     }
 
-    // Hide all tutorial highlight objects
     private void HideAllHighlights()
     {
         if (scrollFeedHighlight != null) scrollFeedHighlight.SetActive(false);

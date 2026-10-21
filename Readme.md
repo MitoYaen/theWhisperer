@@ -1,116 +1,18 @@
-# The Whisperer - Readme.md
+# The Whisperer
 
-<aside>
-📌
+I worked on The Whisperer, a turn-based narrative strategy and social media simulation set during a fictionalized version of Iran's 2022 "Woman, Life, Freedom" protests. Players scroll through protest content and choose what to amplify, where, and when. This portfolio repository is a final-stage snapshot; the original development history and branches aren't included.
 
-This repo is a snapshot of the project at its final stage, kept here for portfolio purposes. The original development history and branches aren't included.
+As technical game designer, I built all the in-engine systems, data architecture, and risk/engagement formula and wrote all 420 tag/caption entries. My teammates handled post narratives. We were a team of 3 working for 7 weeks. The web demo, designed for mobile, is playable to Day 5 with 4 fictional platforms. I used Unity 6000.0.34f1, C#, DOTween for UI animation, and TextMeshPro. I used AI-assisted troubleshooting during development.
 
-</aside>
+I tied engagement to surveillance risk because amplifying protest content should carry consequences. Platform multipliers, up to 3 additive tags, 1 exclusive caption, and time-of-day curves shape both values. There's no high-reach, low-risk route. Daily summaries and morning consequences come from risk thresholds, post performance, content direction, and platform rather than pre-written story beats: surveillance, censorship, community response, international attention, shadowbans, and account flags.
 
-## About
-
-The Whisperer is a social media simulation game set during a fictionalized version of Iran's 2022 "Woman, Life, Freedom" protests. You scroll through a feed of protest content, pick what to amplify, then choose a platform, tags, caption, and timing. Every choice shifts the balance between engagement and surveillance risk.
-
-- **Genre:** Social media simulation, Turn-based narrative strategy
-- **Engine:** Unity 6000.0.34f1
-- **Platform:** Web (demo), designed for mobile
-- **Team:** 3 (I was the only one working in-engine)
-- **Duration:** 7 weeks
-- **Shipped scope:** Playable to Day 5, 420 tag/caption entries, 4 fictional platforms, risk/engagement feedback loop with daily summaries
-
----
-
-## My Role
-
-**Technical Game Designer: Systems, Data Architecture, Risk/Engagement Formula**
-
-I did all the in-engine implementation and wrote all 420 tag/caption entries myself. My teammates handled narrative content for posts.
-
-### What I Built
-
-- **Core data pipeline:** `ScriptableObject`-based post structure paired with a CSV-backed `TagCaptionDictionary` for tag/caption lookup. Content authoring and formula tuning stay completely separate.
-- **6-step posting flow:** Feed → Post Detail → Platform → Tags → Caption → Confirm. Each step reads from and writes to a shared `PostData` instance. They're modular, don't depend on each other.
-- **Risk/engagement formula:** Platform multipliers, additive tag stacking (max 3), exclusive caption (max 1), time-of-day curves. Engagement and risk always move together. There's no high-reach, low-risk path.
-- **Day/hour cycle and post lifecycle:** Posts spawn in the feed, build up engagement and risk over time, then feed into end-of-day summaries that create next-morning consequences like surveillance, shadowbans, or account flags.
-- **Feedback screens:** `DailySummaryUI` and `MorningReportUI` close the loop, letting players see per-post results and what events those results triggered.
-
----
-
-## Architecture Overview
-
-### Data Layer
-
-| Class | What it does |
-| --- | --- |
-| `PostData` | ScriptableObject holding all post attributes: content direction, platform, tags, caption, engagement, risk, timestamps. Works as both authoring template and runtime instance (deep-copied per flow). |
-| `TagCaptionDictionary` | Query system organized by `ContentDirection → Style → entries`. Each entry has its own engagement and risk values. |
-| `PostStatistics` | Runtime stats: views, likes, shares, virality score, shadow ban and restriction status per post. |
-| `PostInstance` | Wraps a `PostData` reference with lifecycle state (`Live`, `Hidden`, `Banned`) and timestamps. |
-| `GameEvent` | Data class for world events from the consequence system. Carries follower, influence, risk, and narrative power impacts. |
-
-### Flow and UI Layer
-
-| Class | What it does |
-| --- | --- |
-| `PostingFlowManager` | State machine for the 6-step posting flow. Handles panel visibility, step transitions, navigation. Each step is independent. |
-| `UIM_TagCaption` | Tag/caption selection UI. Pulls from `TagCaptionDictionary` by direction + style, enforces slot limits, handles toggle/deselect, writes to `PostData` directly. |
-| `UIM_Platform` | Platform selection UI. Configures buttons per platform with matching risk/reach profiles. |
-| `UIM_PostDataLoader` | Manages the runtime `PostData` instance: deep-copy, UI binding, cleanup. |
-| `UIM_Posting` | Send/schedule UI. Immediate posting or time-slot scheduling through `TimeManager`. |
-| `EditPostUIManager` | Generic field editor on UI buttons. Writes a specific field (platform, quote, engagement/risk, etc.) to the shared `PostData` on click. |
-
-### World Systems
-
-| Class | What it does |
-| --- | --- |
-| `FeedManager` | Post lifecycle: posting, stat updates on interval, follower gain calculations, shadow ban/censorship checks, consequence generation. |
-| `ScrollingFeed` | Infinite scroll feed with dynamic spawning. Mixes filler content with interactive `PostData`-backed special items. Filters templates by in-game day. |
-| `PlayerStatus` | Player metrics: followers, influence, risk, watchlist level. Hourly risk decay, daily fluctuation, surveillance checks. |
-| `DailySummaryUI` | End-of-day screen with per-post stats. Generates next-day events based on performance and player status. |
-| `MorningReportUI` | Morning briefing. Shows events one by one, applies effects to `PlayerStatus`, triggers Day 1 tutorials. |
-| `SpecialItemTransition` | Animated transition when a special post pops out of the feed into the overlay. Uses DOTween. |
-| `SwipeHandlerUI` / `SwipeReceiver` | Touch input. Swipe right = process, left = skip, down = save. Screen-percentage thresholds. |
-
-### Support
-
-| Class | What it does |
-| --- | --- |
-| `PopupManager` | Singleton popup queue. Message and warning types, pauses game time while showing. |
-| `TutorialPopupsManager` | Sequenced tutorial popups for Day 1. |
-| `GameUtils` | Debug logging wrapper with conditional output. |
-| `GameEventCreator` | Editor tool for authoring first-day events and pushing them to `MorningReportUI`. |
-
----
-
-## Key Design Decisions
-
-### Template vs. Runtime Instance Separation
-
-Each posting flow deep-copies the `PostData` template at the start. All 6 steps work on that copy. When the flow finishes, the copy goes to the feed system. If the player cancels, it gets destroyed. Keeps authoring data clean.
-
-### Additive Tag System
-
-Tags aren't just labels. Each one has its own `engagementValue` and `riskValue`, pulled by content direction and style. Picking up to 3 tags changes the post's engagement and risk additively, so different combinations actually produce different outcomes.
-
-### Correlated Risk and Engagement
-
-The formula is set up so engagement and risk always go up together. You can't get high reach without high risk. That's intentional: the subject matter demands it. Amplifying protest content should always come with consequences.
-
-### Emergent Consequences
-
-Daily summaries and morning reports come from accumulated data, not pre-written story beats. The system looks at risk thresholds, post performance, content direction, and platform, then generates fitting events: surveillance, censorship, community response, international attention, and so on.
-
----
-
-## Tech Stack
-
-- **Engine:** Unity 6000.0.34f1
-- **Language:** C#
-- **Key dependencies:** DOTween (UI animation), TextMeshPro
-- **Architecture:** ScriptableObject-driven data, singleton managers, event-based communication (`Action` delegates)
-- **Content pipeline:** ScriptableObject templates + CSV-backed dictionary for bulk authoring
-
----
+- Data: ScriptableObject PostData holds content direction, platform, tags, caption, engagement, risk, and timestamps; each flow deep-copies it, passes the finished copy to the feed, or destroys it on cancellation, protecting templates.
+- Content: CSV-backed TagCaptionDictionary groups entries by ContentDirection → Style, with engagement/risk values per entry; content authoring stays separate from formula tuning. PostStatistics tracks views, likes, shares, virality, shadowbans, and restrictions; PostInstance wraps a PostData reference with Live/Hidden/Banned states and timestamps.
+- Flow: PostingFlowManager controls panels/navigation through 6 independent steps, Feed → Post Detail → Platform → Tags → Caption → Confirm, sharing PostData. UIM_PostDataLoader handles runtime copies, UI binding, and cleanup; UIM_Platform assigns risk/reach profiles; UIM_TagCaption looks up direction/style, enforces limits, toggles/deselects, and writes directly to PostData; EditPostUIManager buttons edit platform, quote, engagement/risk, or other fields.
+- Time/feed: UIM_Posting sends immediately or schedules slots through TimeManager's day/hour cycle. FeedManager updates stats periodically, calculates follower gains, checks shadowbans/censorship, and generates consequences. ScrollingFeed dynamically mixes filler with interactive, day-filtered post templates in an infinite feed.
+- Consequences: PlayerStatus tracks followers, influence, risk, and watchlist level, with hourly risk decay, daily fluctuation, and surveillance checks. DailySummaryUI shows per-post results and uses performance/player status to generate next-day GameEvents carrying follower/influence/risk/narrative-power impacts; MorningReportUI presents them individually, applies effects, and triggers Day 1 tutorials.
+- Interaction: SpecialItemTransition animates posts from feed to overlay with DOTween; SwipeHandlerUI/SwipeReceiver use screen-percentage thresholds for right/process, left/skip, down/save. PopupManager queues messages/warnings and pauses game time; TutorialPopupsManager sequences Day 1 guidance.
+- Support: singleton managers communicate through Action events; GameUtils conditionally logs; GameEventCreator authors first-day events in-editor and sends them to MorningReportUI.
 
 ## Contact
 

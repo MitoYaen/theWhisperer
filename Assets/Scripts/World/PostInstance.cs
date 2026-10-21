@@ -1,7 +1,7 @@
 [System.Serializable]
 public class PostInstance
 {
-    public PostData dataRef; // 連回原本的 postData
+    public PostData dataRef; // Shared source data
     public enum PostState { Draft, Live, Hidden, Banned }
     public PostState state;
 
@@ -24,10 +24,9 @@ public class PostInstance
     {
         if (state != PostState.Live) return;
 
-        // 模擬: 每日再加固定 10% engagement
+        // 10% daily growth
         dataRef.initialEngagement = (int)(dataRef.initialEngagement * 1.1f);
 
-        // risk check
         if (dataRef.riskLevel > 100)
         {
             dataRef.riskLevel = 100;
@@ -39,11 +38,9 @@ public class PostInstance
     public void EvaluateHourly()
     {
         if (state != PostState.Live) return;
-        // e.g. each hour +2 engagement
         dataRef.initialEngagement += 2;
         if (dataRef.riskLevel >= 80 && UnityEngine.Random.value < 0.1f)
         {
-            // 10% chance to get banned
             state = PostState.Banned;
             GameUtils.Log("Post got banned from EvaluateHourly chance.");
         }

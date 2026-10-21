@@ -35,10 +35,8 @@ public class EditPostUIManager : MonoBehaviour
     private Button selfButton;
     [HideInInspector] public string BtnText;
 
-    // 🔄 Automatically find and connect to PostDataLoader in scene
     public UIM_PostDataLoader postDataLoaderReference;
 
-    // 添加對PostingFlowManager的引用
     private PostingFlowManager flowManager;
 
     private UIM_TagCaption TagCaptionManager;
@@ -50,16 +48,12 @@ public class EditPostUIManager : MonoBehaviour
         selfButton = gameObject.GetComponent<Button>();
         SetTargetPostData();
 
-        // 查找PostingFlowManager
         flowManager = FindFirstObjectByType<PostingFlowManager>();
 
         timeManager = FindFirstObjectByType<TimeManager>();
 
     }
 
-    /// <summary>
-    /// Set target PostData, able to find automatically.
-    /// </summary>
     public void SetTargetPostData(bool AutoFind = true, PostData? Targetpost = null)
     {
         if (Targetpost != null)

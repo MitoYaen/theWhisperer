@@ -6,39 +6,35 @@ public class GameEvent
 {
     public enum EventType
     {
-        Surveillance,          // Government surveillance increased
-        Censorship,            // Content was censored
-        AccountRestriction,    // Account limited or restricted
-        Raid,                  // Physical raid
-        Warning,               // Platform warning
-        Protest,               // Protest event
-        InternationalAttention, // International media coverage
-        Opportunity,           // Positive opportunity
-        TechnicalIssue,        // Internet/technical issue
-        CommunityResponse,     // Community engagement
-        ExternalEvent,  // External world event
-        Martyrdom              // New: Events related to martyrs
+        Surveillance,
+        Censorship,
+        AccountRestriction,
+        Raid,
+        Warning,
+        Protest,
+        InternationalAttention,
+        Opportunity,
+        TechnicalIssue,
+        CommunityResponse,
+        ExternalEvent,
+        Martyrdom
     }
 
     public string title;
     public string description;
     public EventType eventType;
 
-    // Impact values
-    public int followerImpact;      // Change in followers (positive or negative)
-    public float influenceImpact;   // Change in influence
-    public float riskImpact;        // Change in risk level
+    public int followerImpact;
+    public float influenceImpact;
+    public float riskImpact;
 
-    // Narrative power balance (new)
-    public float governmentPowerImpact = 0f;  // Change in government power (positive or negative)
-    public float peoplePowerImpact = 0f;      // Change in people power (positive or negative)
+    public float governmentPowerImpact = 0f;
+    public float peoplePowerImpact = 0f;
 
-    // Associated PostData (new)
     [NonSerialized] public PostData relatedPost;
-    public string postId;  // Store reference to post ID for serialization
-    public string postSummary;  // Brief summary of related post content
+    public string postId;  // Serialized post link
+    public string postSummary;
 
-    // Original constructor (keep this one unchanged)
     public GameEvent(string eventTitle, string eventDesc, EventType type, int followers, float influence, float risk)
     {
         title = eventTitle;
@@ -49,7 +45,6 @@ public class GameEvent
         riskImpact = risk;
     }
 
-    // Additional constructor for narrative power (overload)
     public GameEvent(string eventTitle, string eventDesc, EventType type, int followers, float influence,
                      float risk, float govPower, float peoplePower)
     {
@@ -63,7 +58,6 @@ public class GameEvent
         peoplePowerImpact = peoplePower;
     }
 
-    // Additional constructor for related post (overload)
     public GameEvent(string eventTitle, string eventDesc, EventType type, int followers, float influence,
                      float risk, PostData post)
     {
@@ -77,22 +71,16 @@ public class GameEvent
 
         if (post != null)
         {
-            // Store a summary of the post content
             postSummary = post.QuoteFromTheSource;
-            // You might need to implement a unique ID system for posts
-            // postId = post.uniqueId;
         }
     }
 
-    // Helper method for creating event with narrative power and related post
     public static GameEvent CreateFullEvent(string eventTitle, string eventDesc, EventType type,
                                            int followers, float influence, float risk,
                                            float govPower, float peoplePower, PostData post)
     {
-        // Create event with base parameters
         GameEvent evt = new GameEvent(eventTitle, eventDesc, type, followers, influence, risk);
 
-        // Set additional parameters
         evt.governmentPowerImpact = govPower;
         evt.peoplePowerImpact = peoplePower;
         evt.relatedPost = post;
@@ -100,14 +88,11 @@ public class GameEvent
         if (post != null)
         {
             evt.postSummary = post.QuoteFromTheSource;
-            // You might need to implement a unique ID system for posts
-            // evt.postId = post.uniqueId;
         }
 
         return evt;
     }
 
-    // Get a brief description of this event's impact
     public string GetImpactDescription()
     {
         string impact = "";
@@ -121,7 +106,6 @@ public class GameEvent
         if (riskImpact != 0)
             impact += "Risk: " + (riskImpact >= 0 ? "+" : "") + riskImpact.ToString("F1") + "%\n";
 
-        // Add narrative power balance
         if (governmentPowerImpact != 0)
             impact += "Government Power: " + (governmentPowerImpact >= 0 ? "+" : "") + governmentPowerImpact.ToString("F1") + "%\n";
 

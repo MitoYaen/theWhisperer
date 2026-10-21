@@ -6,7 +6,7 @@ public class UIM_PostDataLoader : MonoBehaviour
 {
     [Header("Post Data Template")]
     public PostData postDataTemplate;
-    [HideInInspector] public PostData postDataInstance; // <-- 可被外部讀取與修改的實例
+    [HideInInspector] public PostData postDataInstance;
 
     [Header("Auto Instantiate")]
     public bool callInstantiatePostDataAtStart = false;
@@ -16,7 +16,6 @@ public class UIM_PostDataLoader : MonoBehaviour
     [SerializeField] private UIM_TagCaption UIM_Tag;
     [SerializeField] private UIM_TagCaption UIM_Caption;
 
-    // 添加對PostingFlowManager的引用
     [SerializeField] private PostingFlowManager flowManager;
 
     [Header("TextColorSelct")]
@@ -65,12 +64,10 @@ public class UIM_PostDataLoader : MonoBehaviour
     [SerializeField] private TextMeshProUGUI engagementText;
     [SerializeField] private TextMeshProUGUI riskLevelText;
 
-    //Internal
     [HideInInspector] public bool HasInit = false;
 
     void Start()
     {
-        // 如果沒有指定flowManager，則在場景中查找
         if (flowManager == null)
         {
             flowManager = FindObjectOfType<PostingFlowManager>();
@@ -82,9 +79,7 @@ public class UIM_PostDataLoader : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Instantiate a new runtime copy from the template.
-    /// </summary>
+    // Runtime copy; keep the template untouched
     public void InstantiatePostData(PostData source)
     {
 
@@ -94,14 +89,11 @@ public class UIM_PostDataLoader : MonoBehaviour
             return;
         }
 
-        // 先清除现有的实例
         ClearPostDataInstance();
 
-        // 创建新实例
-        postDataInstance = Instantiate(source); // 深拷贝
+        postDataInstance = Instantiate(source);
         Debug.Log("New PostData instance created from template: " + source.name);
 
-        // 初始化所有 UI 管理器，确保它们引用的是新实例
         InitializeUIMs();
     }
 
@@ -118,7 +110,6 @@ public class UIM_PostDataLoader : MonoBehaviour
     {
 
 
-        //Text
         if (PosterName != null)
             PosterName.text = postData.PosterName;
         if (PostingTime != null)
@@ -188,14 +179,12 @@ public class UIM_PostDataLoader : MonoBehaviour
             }
         }
 
-        //Sprite
 
         if (PostImage != null)
             PostImage.sprite = postData.postImage;
 
         if (PostImageFrame != null)
         {
-            //WIP
         }
 
         if (GenreSprite != null && GenreText != null)
@@ -297,12 +286,11 @@ public class UIM_PostDataLoader : MonoBehaviour
     public void InitializeUIMs()
     {
 
-        // 确保所有 UI 管理器都先重置再初始化
+        // Clear stale selections before rebinding
         ResetUIMs();
 
         if (UIM_Platform != null)
         {
-            // 传递 postDataLoader 引用给平台 UI 管理器
             UIM_Platform.postDataLoader = this;
             UIM_Platform.Init();
             Debug.Log("UIM_Platform initialized with current postDataLoader.");
@@ -310,15 +298,15 @@ public class UIM_PostDataLoader : MonoBehaviour
 
         if (UIM_Tag != null)
         {
-            UIM_Tag.Reset(); // 先重置
-            UIM_Tag.Invoke(this); // 然后传递 this 作为 postDataLoader
+            UIM_Tag.Reset();
+            UIM_Tag.Invoke(this);
             Debug.Log("UIM_Tag reset and invoked.");
         }
 
         if (UIM_Caption != null)
         {
-            UIM_Caption.Reset(); // 先重置
-            UIM_Caption.Invoke(this); // 然后传递 this 作为 postDataLoader
+            UIM_Caption.Reset();
+            UIM_Caption.Invoke(this);
             Debug.Log("UIM_Caption reset and invoked.");
         }
 
@@ -328,9 +316,7 @@ public class UIM_PostDataLoader : MonoBehaviour
 
     public void Reset()
     {
-        // 先清理实例
         ClearPostDataInstance();
-        // 再重置UI管理器
         ResetUIMs();
         HasInit = false;
     }
@@ -351,9 +337,6 @@ public class UIM_PostDataLoader : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// 清除當前的PostData實例
-    /// </summary>
     public void ClearPostDataInstance()
     {
         if (postDataInstance != null)

@@ -65,9 +65,7 @@ public class TagCaptionDictionary : ScriptableObject
         }
     }
 
-    /// <summary>
-    /// Get list of tags by direction and style.
-    /// </summary>
+    // Returns the stored list; missing key gives an empty list
     public List<TagData> GetTags(ContentDirection direction, Style textStyle)
     {
         if (lookup.ContainsKey(direction) && lookup[direction].ContainsKey(textStyle))
@@ -77,9 +75,7 @@ public class TagCaptionDictionary : ScriptableObject
         return new List<TagData>();
     }
 
-    /// <summary>
-    /// Get list of captions by direction and style.
-    /// </summary>
+    // Returns the stored list; missing key gives an empty list
     public List<CaptionData> GetCaptions(ContentDirection direction, Style textStyle)
     {
         if (lookup.ContainsKey(direction) && lookup[direction].ContainsKey(textStyle))

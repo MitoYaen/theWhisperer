@@ -5,13 +5,11 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "NewPost", menuName = "Game/PostData")]
 public class PostData : ScriptableObject
 {
-    // Enums
     public enum Platforms { tiktok, news, youtube, telegram, instagram, twitter, none };
     public enum Genre { image, UserPosts, video, article, news };
 
     public enum Leaning { Neutral, Government, People};
 
-    // Post's Visible Content
     public Platforms SourcePlatform;
     public String PosterName = "ExamplePoster";
     public Sprite postImage;
@@ -19,9 +17,9 @@ public class PostData : ScriptableObject
     public SerializableDateTime postTime;
     public SerializableDateTime EventHappenedTime;
     [TextArea(1, 4)]
-    public string BriefDescriptionText; // Indicate genre of source
+    public string BriefDescriptionText;
     [TextArea(1, 4)]
-    public string QuoteFromTheSource; // Caption
+    public string QuoteFromTheSource;
     public string Tag1;
     public string Tag2;
     public string Tag3;
@@ -30,21 +28,18 @@ public class PostData : ScriptableObject
     [HideInInspector] public bool IsTag3Changed = false;
 
 
-    // Post's Hidden Attributes
-    public int availableFromDay = 1; // The day when this post becomes available in the feed
+    public int availableFromDay = 1; // Inclusive first feed day
     public bool isRealSource;
     public Leaning PostLeaning = Leaning.Neutral;
     public Platforms suitablePlatforms;
-    public int initialEngagement; // 初始热度
-    public float riskLevel; // 监控风险值
+    public int initialEngagement;
+    public float riskLevel;
 
-    // **Content Direction**
     public TagCaptionDictionary.ContentDirection contentDirection;
 
-    // **Reference to Dictionary**
     public TagCaptionDictionary tagCaptionDictionary;
 
-    // **Serializable structure for DateTime**
+    // Unity-serializable DateTime fields
     [Serializable]
     public struct SerializableDateTime
     {
